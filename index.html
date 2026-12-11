@@ -90,6 +90,8 @@ a{color:#0B6E8A}a:hover{color:#08546A}
 
 .flow{stroke-dasharray:5 7;animation:flow 1.4s linear infinite}
 @keyframes flow{to{stroke-dashoffset:-24}}
+.ghost{position:absolute;z-index:-1;pointer-events:none}
+@media (max-width:720px){.ghost{transform:scale(.6)}}
 .breathe{animation:breathe 9s ease-in-out infinite;transform-origin:50% 90%}
 @keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
 
@@ -372,7 +374,8 @@ html{scroll-padding-top:84px}
   </div>
 </section>
 
-<section aria-labelledby="zosto" style="background: #FFFFFF; border-top: 1px solid #E6E1D8; border-bottom: 1px solid #E6E1D8">
+<section aria-labelledby="zosto" style="position: relative; isolation: isolate; overflow: clip; background: #FFFFFF; border-top: 1px solid #E6E1D8; border-bottom: 1px solid #E6E1D8">
+  <svg class="ghost breathe" aria-hidden="true" viewBox="0 0 100 100" style="left: -150px; top: -130px; width: 520px; height: 520px; opacity: 0.45"><path d="M50,92 C20,74 12,34 30,8 C46,32 54,64 50,92 Z" fill="none" stroke="#A8457E" stroke-width="0.35"></path><path d="M50,92 C80,74 88,34 70,8 C54,32 46,64 50,92 Z" fill="none" stroke="#0B6E8A" stroke-width="0.35"></path></svg>
   <div style="max-width: 1200px; margin: 0 auto; padding: 96px 32px; display: flex; flex-direction: column; gap: 56px">
     <div class="why">
       <div class="why-art"><img src="images/evening.jpg" alt="Лекарка доцна навечер сама во ординацијата куца на компјутер, покрај куп папки."></div>
@@ -399,7 +402,8 @@ html{scroll-padding-top:84px}
   </div>
 </section>
 
-<section id="kako" aria-labelledby="kako-h" style="max-width: 1200px; margin: 0 auto; padding: 112px 32px; display: flex; flex-direction: column; gap: 56px">
+<section id="kako" aria-labelledby="kako-h" style="position: relative; isolation: isolate; max-width: 1200px; margin: 0 auto; padding: 112px 32px; display: flex; flex-direction: column; gap: 56px">
+  <svg class="ghost breathe" aria-hidden="true" viewBox="0 0 100 100" style="right: -200px; top: 40px; width: 420px; height: 420px; opacity: 0.08"><path d="M50,92 C20,74 12,34 30,8 C46,32 54,64 50,92 Z" fill="#A8457E"></path><path d="M50,92 C80,74 88,34 70,8 C54,32 46,64 50,92 Z" fill="#0B6E8A"></path></svg>
   <div style="display: flex; flex-direction: column; gap: 18px; max-width: 720px">
     <h2 class="rv" id="kako-h" style="margin: 0; font-size: clamp(32px, 4vw, 50px); line-height: 1.08; font-weight: 650; letter-spacing: -0.025em; color: #0A1633">Еден клик за почеток. Еден за крај.</h2>
     <p style="margin: 0; font-size: 19px; line-height: 1.6; color: #4A5468">Помеѓу нив, текстот се пишува сам. Glotia ве слуша двапати: еднаш брзо, за веднаш да гледате што пишува, и уште еднаш внимателно, за конечниот текст.</p>
@@ -438,7 +442,8 @@ html{scroll-padding-top:84px}
   </div>
 </section>
 
-<section id="popravki" aria-labelledby="popravki-h" style="background: #EFEBE3">
+<section id="popravki" aria-labelledby="popravki-h" style="position: relative; isolation: isolate; overflow: clip; background: #EFEBE3">
+  <svg class="ghost breathe" aria-hidden="true" viewBox="0 0 100 100" style="left: -170px; bottom: -170px; width: 560px; height: 560px; opacity: 0.5"><path d="M50,92 C20,74 12,34 30,8 C46,32 54,64 50,92 Z" fill="none" stroke="#A8457E" stroke-width="0.35"></path><path d="M50,92 C80,74 88,34 70,8 C54,32 46,64 50,92 Z" fill="none" stroke="#0B6E8A" stroke-width="0.35"></path></svg>
   <div style="max-width: 1200px; margin: 0 auto; padding: 112px 32px; display: flex; flex-direction: column; gap: 56px">
     <div style="display: flex; flex-direction: column; gap: 18px; max-width: 760px">
       <h2 class="rv" id="popravki-h" style="margin: 0; font-size: clamp(32px, 4vw, 50px); line-height: 1.08; font-weight: 650; letter-spacing: -0.025em; color: #0A1633">Што машината ќе згреши, Glotia го поправа.</h2>
@@ -583,7 +588,8 @@ html{scroll-padding-top:84px}
   </div>
 </section>
 
-<section id="privatnost" aria-labelledby="priv-h" style="max-width: 1200px; margin: 0 auto; padding: 120px 32px; display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
+<section id="privatnost" aria-labelledby="priv-h" style="position: relative; isolation: isolate; max-width: 1200px; margin: 0 auto; padding: 120px 32px; display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
+  <svg class="ghost breathe" aria-hidden="true" viewBox="0 0 100 100" style="left: -230px; bottom: 110px; width: 400px; height: 400px; opacity: 0.08"><path d="M50,92 C20,74 12,34 30,8 C46,32 54,64 50,92 Z" fill="#A8457E"></path><path d="M50,92 C80,74 88,34 70,8 C54,32 46,64 50,92 Z" fill="#0B6E8A"></path></svg>
   <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
     <h2 class="rv" id="priv-h" style="margin: 0; font-size: clamp(32px, 4vw, 50px); line-height: 1.08; font-weight: 650; letter-spacing: -0.025em; color: #0A1633">Снимката останува кај вас.</h2>
     <p style="margin: 0; font-size: 19px; line-height: 1.6; color: #4A5468">Целото препознавање говор работи на компјутерот на кој диктирате. Нема облак, нема сервер, нема сметка што може да протече.</p>
@@ -615,7 +621,8 @@ html{scroll-padding-top:84px}
   </div>
 </section>
 
-<section aria-labelledby="pilot-rez" style="background: #FFFFFF; border-top: 1px solid #E6E1D8; border-bottom: 1px solid #E6E1D8">
+<section aria-labelledby="pilot-rez" style="position: relative; isolation: isolate; overflow: clip; background: #FFFFFF; border-top: 1px solid #E6E1D8; border-bottom: 1px solid #E6E1D8">
+  <svg class="ghost breathe" aria-hidden="true" viewBox="0 0 100 100" style="right: -120px; top: -110px; width: 420px; height: 420px; opacity: 0.45"><path d="M50,92 C20,74 12,34 30,8 C46,32 54,64 50,92 Z" fill="none" stroke="#A8457E" stroke-width="0.35"></path><path d="M50,92 C80,74 88,34 70,8 C54,32 46,64 50,92 Z" fill="none" stroke="#0B6E8A" stroke-width="0.35"></path></svg>
   <div style="max-width: 1200px; margin: 0 auto; padding: 104px 32px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
     <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
       <span class="ico" aria-hidden="true"><svg viewBox="0 0 30 30" aria-hidden="true"><circle class="s" cx="15" cy="15" r="11"/><path class="s" d="M15 15V9"/><path class="s o hand" d="M15 15l6 3"/></svg></span>
@@ -649,7 +656,8 @@ html{scroll-padding-top:84px}
   </div>
 </section>
 
-<footer class="site-foot" style="background: #0A1633; color: #B9C2D6">
+<footer class="site-foot" style="position: relative; isolation: isolate; overflow: clip; background: #0A1633; color: #B9C2D6">
+  <svg class="ghost breathe" aria-hidden="true" viewBox="0 0 100 100" style="right: -110px; bottom: -150px; width: 440px; height: 440px; opacity: 0.2"><path d="M50,92 C20,74 12,34 30,8 C46,32 54,64 50,92 Z" fill="none" stroke="#E39AC6" stroke-width="0.35"></path><path d="M50,92 C80,74 88,34 70,8 C54,32 46,64 50,92 Z" fill="none" stroke="#5FB3D9" stroke-width="0.35"></path></svg>
   <div class="foot-top">
     <div class="foot-brand">
       <a href="#top" aria-label="Glotia, почетна" style="display: flex; align-items: center; gap: 10px; color: #FFFFFF; text-decoration: none"><svg width="30" height="30" viewBox="0 0 100 100" aria-hidden="true"><path d="M50,92 C20,74 12,34 30,8 C46,32 54,64 50,92 Z" fill="#E39AC6"></path><path d="M50,92 C80,74 88,34 70,8 C54,32 46,64 50,92 Z" fill="#5FB3D9" fill-opacity="0.9"></path></svg><span style="font-size: 24px; font-weight: 600; letter-spacing: -0.01em">glotia</span></a>
