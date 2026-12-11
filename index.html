@@ -216,11 +216,14 @@ a{color:#0B6E8A}a:hover{color:#08546A}
 .facts{display:flex;flex-wrap:wrap;gap:10px 22px}
 .facts span{display:inline-flex;align-items:center;gap:8px}
 .facts svg{width:20px;height:20px;overflow:visible}
+.facts .mkflag{width:24px}
+@media (prefers-reduced-motion:no-preference){.mkflag{transform-origin:left center;animation:mkwave 4s ease-in-out infinite}.mksun{transform-origin:15px 15px;animation:mksun 4s ease-in-out infinite}@keyframes mkwave{0%,100%{transform:skewY(0)}50%{transform:skewY(-3deg)}}@keyframes mksun{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}}
 /* the pilot cards: no number until it is measured, only a quiet sign that measuring is under way */
 .live-dot{display:inline-block;width:9px;height:9px;border-radius:50%;animation:wave 1.6s ease-in-out infinite}
 .measure{display:block;height:4px;border-radius:2px;overflow:hidden;position:relative}
-.measure>span{position:absolute;top:0;bottom:0;width:30%;border-radius:2px;animation:measure 2.6s ease-in-out infinite}
-@keyframes measure{0%{left:-30%}100%{left:100%}}
+.measure>span{position:absolute;top:0;bottom:0;left:0;border-radius:2px;transform-origin:left}
+@keyframes fillbar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:no-preference){.fillbar{animation:fillbar linear both;animation-timeline:view();animation-range:entry 30% cover 45%}}
 /* footer */
 .foot-top{max-width:1200px;margin:0 auto;padding:72px 32px 56px;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:40px}
 .foot-brand{display:flex;flex-direction:column;gap:16px}
@@ -295,7 +298,7 @@ html{scroll-padding-top:84px}
       <a class="g-btn g-dark" href="#pilot">Побарајте пилот</a>
       <a class="g-link" href="#kako">Погледнете како работи</a>
     </div>
-    <p class="facts" style="margin: 10px 0 0; font-size: 14.5px; color: #4A5468"><span><svg viewBox="0 0 30 30" aria-hidden="true"><rect class="s" x="9" y="3" width="8" height="13" rx="4"/><path class="s" d="M5.5 13a7.5 7.5 0 0 0 15 0M13 20.5V25M9.5 25h7"/><path class="s o wave" d="M21.5 6.5a6 6 0 0 1 0 9"/><path class="s o wave w2" d="M25 4a10 10 0 0 1 0 14"/></svg>На македонски</span><span><svg viewBox="0 0 30 30" aria-hidden="true"><rect class="s" x="3.5" y="5" width="23" height="15" rx="2"/><path class="s" d="M11 25.5h8M15 20v5.5"/><path class="s o glow" d="M8 12.5h5M8 15.5h9"/></svg>На вашиот компјутер</span><span><svg viewBox="0 0 30 30" aria-hidden="true"><path class="s cloud" d="M9 23h13a4.5 4.5 0 0 0 .5-9 7 7 0 0 0-13.6 1.4A3.9 3.9 0 0 0 9 23z"/><path class="s o slash" d="M5 26L25 5"/></svg>Без интернет</span></p>
+    <p class="facts" style="margin: 10px 0 0; font-size: 14.5px; color: #4A5468"><span><svg class="mkflag" viewBox="0 0 30 30" aria-hidden="true"><defs><clipPath id="mk-clip"><rect x="1" y="6" width="28" height="18" rx="3"/></clipPath></defs><g clip-path="url(#mk-clip)"><rect x="1" y="6" width="28" height="18" fill="#D20000"/><g fill="#FFE600"><path d="M15 15 29 12.6v4.8zM15 15 1 12.6v4.8zM15 15 12.8 6h4.4zM15 15 12.8 24h4.4zM15 15 1 9.4V6h4zM15 15 25 6h4v3.4zM15 15 1 20.6V24h4zM15 15 25 24h4v-3.4z"/><circle cx="15" cy="15" r="4.3" fill="#D20000"/><circle class="mksun" cx="15" cy="15" r="3.5"/></g></g><rect x="1" y="6" width="28" height="18" rx="3" fill="none" stroke="rgba(10,22,51,.18)" stroke-width=".8"/></svg>На македонски</span><span><svg viewBox="0 0 30 30" aria-hidden="true"><rect class="s" x="3.5" y="5" width="23" height="15" rx="2"/><path class="s" d="M11 25.5h8M15 20v5.5"/><path class="s o glow" d="M8 12.5h5M8 15.5h9"/></svg>На вашиот компјутер</span><span><svg viewBox="0 0 30 30" aria-hidden="true"><path class="s cloud" d="M9 23h13a4.5 4.5 0 0 0 .5-9 7 7 0 0 0-13.6 1.4A3.9 3.9 0 0 0 9 23z"/><path class="s o slash" d="M5 26L25 5"/></svg>Без интернет</span></p>
   </div>
   </div>
   <div class="hero-art">
@@ -383,7 +386,7 @@ html{scroll-padding-top:84px}
         </div>
       </div>
       <div style="position: relative; padding: 22px 24px 10px; font-size: 16px; line-height: 1.65; min-height: 300px; display: flex; flex-direction: column; gap: 6px">
-        <div class="ln"><span class="dr d1">Пациентка на седумдесет и четири години, хоспитализирана поради засилен задув.</span><span class="fi f1">Пациентка на <span class="hl-num">74</span> години, хоспитализирана поради засилен задув.</span></div>
+        <div class="ln"><span class="dr d1">Пациент на седумдесет и четири години, хоспитализиран поради засилен задув.</span><span class="fi f1">Пациент на <span class="hl-num">74</span> години, хоспитализиран поради засилен задув.</span></div>
         <div class="ln"><span class="dr d2">отпорано со артериска хипертензија и шеќерна болест.</span><span class="fi f2">Од порано со <span class="hl-dx">артериска хипертензија</span> и <span class="hl-dx">шеќерна болест</span>.</span></div>
         <div class="ln"><span class="dr d3">При прием сатурација осумдесет и девет проценти, крвен притисок 150 на 90.</span><span class="fi f3">При прием: сатурација <span class="hl-num">89 %</span>, крвен притисок <span class="hl-num">150/90</span> mmHg.</span></div>
         <div class="ln"><span class="dr d4">Терапија: биспролол 5 mg, аторвастатин 4 mg.</span><span class="fi f4">Терапија: <span class="hl-drug hl-fix">бисопролол</span> <span class="hl-num">5 mg</span>, <span class="hl-drug">аторвастатин</span> <span class="hl-check k4">4 mg</span>.</span></div>
@@ -662,18 +665,18 @@ html{scroll-padding-top:84px}
     <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
       <span class="ico" aria-hidden="true"><svg viewBox="0 0 30 30" aria-hidden="true"><circle class="s" cx="15" cy="15" r="11"/><path class="s" d="M15 15V9"/><path class="s o hand" d="M15 15l6 3"/></svg></span>
       <h2 class="rv" id="pilot-rez" style="margin: 0; font-size: clamp(32px, 4vw, 50px); line-height: 1.08; font-weight: 650; letter-spacing: -0.025em; color: #0A1633">Колку време заштедува?</h2>
-      <p style="margin: 0; font-size: 19px; line-height: 1.6; color: #4A5468">Тоа го мериме сега. Во пилотот со лекари во Македонија бележиме колку трае секој извештај, со и без <span class="gname">Glotia</span>. Резултатите ќе ги објавиме тука, такви какви што се.</p>
+      <p style="margin: 0; font-size: 19px; line-height: 1.6; color: #4A5468">Досегашните мерења од пилотот: колку трае еден извештај, со и без <span class="gname">Glotia</span>. Продолжуваме да мериме и резултатите ги објавуваме тука, такви какви што се.</p>
     </div>
     <div style="flex: 1 1 420px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(190px, 100%), 1fr)); gap: 16px">
       <div class="rv pilot-card" style="background: #FFFFFF; border: 1px solid #E6E1D8; border-radius: 18px; padding: 24px 26px; min-height: 160px; display: flex; flex-direction: column; justify-content: space-between; gap: 18px; box-shadow: 0 10px 30px rgba(10,22,51,0.06)">
         <span style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 17px; font-weight: 600; color: #0A1633">Со куцање</span><span style="font-size: 14px; color: #5E6577">минути по извештај</span></span>
-        <span style="display: flex; align-items: center; gap: 10px; font-size: 24px; font-weight: 600; color: #0A1633"><span class="live-dot" style="background: #0A1633"></span>Се мери</span>
-        <span class="measure" aria-hidden="true" style="background: #E6E1D8"><span style="background: #0A1633"></span></span>
+        <span style="display: flex; align-items: baseline; gap: 8px; color: #0A1633"><span style="font-size: 56px; line-height: 1; font-weight: 700; letter-spacing: -0.03em">16</span><span style="font-size: 20px; font-weight: 600">мин</span></span>
+        <span class="measure" aria-hidden="true" style="background: #E6E1D8"><span class="fillbar" style="background: #0A1633; width: 100%"></span></span>
       </div>
       <div class="rv pilot-card" style="background: #FFFFFF; border: 1px solid #E6E1D8; border-radius: 18px; padding: 24px 26px; min-height: 160px; display: flex; flex-direction: column; justify-content: space-between; gap: 18px; box-shadow: 0 10px 30px rgba(10,22,51,0.06)">
         <span style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 17px; font-weight: 600; color: #0A1633">Со <span class="gname">Glotia</span></span><span style="font-size: 14px; color: #5E6577">минути по извештај</span></span>
-        <span style="display: flex; align-items: center; gap: 10px; font-size: 24px; font-weight: 600; color: #0B6E8A"><span class="live-dot" style="background: #0B6E8A"></span>Се мери</span>
-        <span class="measure" aria-hidden="true" style="background: #E2F0F3"><span style="background: #0B6E8A"></span></span>
+        <span style="display: flex; align-items: baseline; gap: 8px; color: #0B6E8A"><span style="font-size: 56px; line-height: 1; font-weight: 700; letter-spacing: -0.03em">3</span><span style="font-size: 20px; font-weight: 600">мин</span></span>
+        <span class="measure" aria-hidden="true" style="background: #E2F0F3"><span class="fillbar" style="background: #0B6E8A; width: 19%"></span></span>
       </div>
     </div>
   </div>
@@ -683,7 +686,6 @@ html{scroll-padding-top:84px}
   <div class="cta-art"><img src="images/leaving.jpg" alt="Лекарката си оди од ординацијата навреме: го затвора лаптопот, со торба на рамо, во попладневно сонце."></div>
   <div class="cta-inner">
     <div class="cta-text">
-      <div class="breathe" aria-hidden="true" style="width: 56px; height: 56px"><svg width="100%" height="100%" viewBox="0 0 100 100"><path d="M50,92 C20,74 12,34 30,8 C46,32 54,64 50,92 Z" fill="#A8457E" fill-opacity="0.85"></path><path d="M50,92 C80,74 88,34 70,8 C54,32 46,64 50,92 Z" fill="#0B6E8A" fill-opacity="0.8"></path></svg></div>
       <h2 class="rv" id="pilot-h" style="margin: 0; font-size: clamp(34px, 4.2vw, 56px); line-height: 1.04; font-weight: 700; letter-spacing: -0.03em; color: #0A1633">Пробајте ја <span class="gname">Glotia</span> во вашата ординација.</h2>
       <p style="margin: 0; font-size: 19px; line-height: 1.6; color: #4A5468; max-width: 480px">Бараме лекари за пилот. <span class="gname">Glotia</span> работи на компјутерот што веќе го имате, и не ви треба интернет за да диктирате.</p>
       <a class="g-btn g-dark" href="#pilot" style="align-self: flex-start; margin-top: 8px; min-height: 54px; padding: 0 34px; font-size: 17px">Побарајте пилот</a>
