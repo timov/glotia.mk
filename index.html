@@ -156,8 +156,11 @@ a{color:#0B6E8A}a:hover{color:#08546A}
 @media (max-width:720px){
 .sec{padding-top:64px!important;padding-bottom:64px!important;padding-left:24px!important;padding-right:24px!important;gap:40px!important}
 #pise.sec{padding-top:12px!important}
-.ghost-fill{display:none}
-.ghost{opacity:.35!important;width:250px!important;height:250px!important}
+.ghost{width:300px!important;height:300px!important}
+.ghost[style*="left:"]{left:-110px!important}
+.ghost[style*="right:"]{right:-110px!important}
+.ghost-fill{opacity:.14!important}
+#pise .ghost-fill{left:-110px!important;top:-30px!important;width:280px!important;height:280px!important}
 .slogan .dot{display:none}
 .slogan{flex-basis:100%;margin-left:32px;margin-top:-6px}
 /* the hero: the painting behind the text, as the first screen */
@@ -169,7 +172,7 @@ a{color:#0B6E8A}a:hover{color:#08546A}
 .hero-cta{flex-direction:column;align-items:stretch!important;gap:14px!important}
 .hero-cta .g-btn{justify-content:center;min-height:56px}
 .hero-cta .g-link{align-self:center}
-.hero .facts{margin-top:4px!important;text-shadow:0 0 14px rgba(246,244,239,.95)}
+.hero .facts{justify-content:center;margin-top:4px!important;text-shadow:0 0 14px rgba(246,244,239,.95)}
 .hero-art{align-self:end;justify-self:stretch;width:100%;height:360px;aspect-ratio:auto;margin-top:480px}
 .hero-art img{object-position:92% 50%;-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 34%,#000 94%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 0,#000 34%,#000 94%,transparent 100%)}
 .listen{left:5%;bottom:9%;top:auto;width:184px;padding:8px 10px 9px;border-radius:12px}
