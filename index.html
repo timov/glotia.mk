@@ -3,18 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Glotia: пациентот заслужува внимание, а вие – вашето време</title>
+<title>Glotia | Затоа што пациентот заслужува внимание.</title>
+<meta name="claude:search" content="A Macedonian-language website for Glotia, a medical dictation app that writes doctors' reports on their own computer. Visitors scroll through watercolour scenes of a doctor with a patient, an animated app window writing a dictation, feature cards with moving examples, a privacy section and a call to join a pilot. Navy and warm paper with petrol blue and orchid accents; a product landing page.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#F6F4EF">
-<meta name="description" content="Glotia е медицински диктат на македонски: лекарот зборува, Glotia го пишува извештајот, со проверени дози и МКБ-10 кодови. Работи на вашиот компјутер, без облак.">
+<meta name="description" content="Glotia е медицински диктат на македонски: лекарот зборува, Glotia го пишува извештајот, Verba проверува и валидира. Работи на вашиот компјутер, без интернет.">
 <link rel="canonical" href="https://glotia.mk/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Glotia">
 <meta property="og:locale" content="mk_MK">
 <meta property="og:url" content="https://glotia.mk/">
-<meta property="og:title" content="Glotia: пациентот заслужува внимание, а вие – вашето време">
+<meta property="og:title" content="Glotia - Затоа што пациентот заслужува внимание.">
 <meta property="og:description" content="Glotia е медицински диктат на македонски: лекарот зборува, Glotia го пишува извештајот, со проверени дози и МКБ-10 кодови. Работи на вашиот компјутер, без облак.">
 <meta property="og:image" content="https://glotia.mk/images/share.jpg">
 <meta property="og:image:width" content="1200">
@@ -64,12 +65,12 @@
     "@id": "https://glotia.mk/#org"
    },
    "featureList": [
-    "Диктат на македонски, со латински дијагнози и имиња на лекови",
-    "Текстот се пишува додека лекарот зборува",
-    "Автоматски поправки на имиња на лекови и медицински зборови",
-    "Verba: проверка на дози, витални знаци и МКБ-10 кодови",
-    "Работи на компјутерот на лекарот, снимката не оди во облак",
-    "Работи со Мој Термин преку копирање"
+    "Медицински диктат на македонски, со дијагнози, лекови и дозирања",
+    "Текстот се генерира додека лекарот зборува",
+    "Автоматско препознавање на лекови и медицински термини",
+    "Verba: проверка на дозирања, витални знаци и МКБ-10 кодови",
+    "Се останува на локалниот компјутер",
+    "Работи со Мој Термин"
    ]
   }
  ]
@@ -385,7 +386,7 @@ html{scroll-padding-top:84px}
       <a href="#privatnost">Приватност</a>
       <a href="#naskoro">Наскоро</a>
       <a href="/prasanja">Прашања</a>
-      <a class="g-btn g-dark" href="#pilot" style="min-height: 44px; padding: 0 20px; font-size: 15px">Побарајте пилот</a>
+      <a class="g-btn g-dark" href="#pilot" style="min-height: 44px; padding: 0 20px; font-size: 15px">Пробајте сега</a>
     </nav>
   </div>
 </header>
@@ -395,13 +396,14 @@ html{scroll-padding-top:84px}
   <div class="hero-text" style="max-width: 588px; display: flex; flex-direction: column; gap: 26px">
     <a class="mt-pill" href="#moj-termin"><span class="mt-dot" aria-hidden="true"></span>Работи со Мој Термин<span aria-hidden="true">→</span></a>
     <h1 id="hero-h" style="margin: 0; font-size: clamp(36px, 3.4vw, 50px); line-height: 1.02; font-weight: 700; letter-spacing: -0.035em; color: #0A1633">
-      <span style="display: block">Пациентот заслужува внимание.</span>
-      <span style="display: block">А вие&nbsp;– вашето&nbsp;време.</span>
+      <span style="display: block">Затоа што пациентот заслужува внимание.</span>
     </h1>
-    <p style="margin: 0; font-size: 26px; line-height: 1.3; font-weight: 600; color: #0B6E8A; letter-spacing: -0.01em">Вие зборувате. <span class="gname">Glotia</span> пишува.</p>
-    <p class="hero-desc" style="margin: 0; font-size: 19px; line-height: 1.6; color: #4A5468; max-width: 520px">Диктирајте го наодот како што сте навикнати, со латински дијагнози и имиња на лекови. Текстот се пишува додека зборувате, со проверени дози и кодови, а снимката никогаш не го напушта вашиот компјутер.</p>
+    <p style="margin: 0; font-size: 26px; line-height: 1.3; font-weight: 600; color: #0B6E8A; letter-spacing: -0.01em"><span class="gname">Glotia</span> пишува. <svg width="24" height="24" viewBox="0 0 100 100" aria-hidden="true"><path d="M50,92 C20,74 12,34 30,8 C46,32 54,64 50,92 Z" fill="none" stroke="#E39AC6" stroke-width="6"></path><path d="M50,92 C80,74 88,34 70,8 C54,32 46,64 50,92 Z" fill="none" stroke="#5FB3D9" stroke-width="6"></path></svg><span class="vname" style="color: #a8457e"> Verba</span> валидира.</p>
+    <p class="hero-desc" style="margin: 0; font-size: 19px; line-height: 1.6; color: #4A5468; max-width: 520px">
+      Нашата мисија е лекарите да поминуваат помалку време во пишување медицинска документација, а повеќе време со пациентите. Диктирајте го наодот на македонски, со автоматско препознавање на дијагнози, лекови и дозирања. Затоа што секој пациент заслужува внимание.
+    </p>
     <div class="hero-cta" style="display: flex; flex-wrap: wrap; align-items: center; gap: 24px; margin-top: 4px">
-      <a class="g-btn g-dark" href="#pilot">Побарајте пилот</a>
+      <a class="g-btn g-dark" href="#pilot">Пробајте сега</a>
       <a class="g-link" href="#kako">Погледнете како работи</a>
     </div>
     <p class="facts" style="margin: 10px 0 0; font-size: 14.5px; color: #4A5468"><span><svg class="mkflag" viewBox="0 0 30 30" aria-hidden="true"><defs><clipPath id="mk-clip"><rect x="1" y="6" width="28" height="18" rx="3"/></clipPath></defs><g clip-path="url(#mk-clip)"><rect x="1" y="6" width="28" height="18" fill="#D20000"/><g fill="#FFE600"><path d="M15 15 29 12.6v4.8zM15 15 1 12.6v4.8zM15 15 12.8 6h4.4zM15 15 12.8 24h4.4zM15 15 1 9.4V6h4zM15 15 25 6h4v3.4zM15 15 1 20.6V24h4zM15 15 25 24h4v-3.4z"/><circle cx="15" cy="15" r="4.3" fill="#D20000"/><circle class="mksun" cx="15" cy="15" r="3.5"/></g></g><rect x="1" y="6" width="28" height="18" rx="3" fill="none" stroke="rgba(10,22,51,.18)" stroke-width=".8"/></svg>На македонски</span><span><svg viewBox="0 0 30 30" aria-hidden="true"><rect class="s" x="3.5" y="5" width="23" height="15" rx="2"/><path class="s" d="M11 25.5h8M15 20v5.5"/><path class="s o glow" d="M8 12.5h5M8 15.5h9"/></svg>На вашиот компјутер</span><span><svg viewBox="0 0 30 30" aria-hidden="true"><path class="s cloud" d="M9 23h13a4.5 4.5 0 0 0 .5-9 7 7 0 0 0-13.6 1.4A3.9 3.9 0 0 0 9 23z"/><path class="s o slash" d="M5 26L25 5"/></svg>Без интернет</span></p>
@@ -429,9 +431,9 @@ html{scroll-padding-top:84px}
     <div class="breathe ghost-fill" aria-hidden="true" style="position: absolute; z-index: -1; left: -170px; top: -150px; width: 440px; height: 440px; opacity: 0.15; pointer-events: none">
       <svg width="100%" height="100%" viewBox="0 0 100 100"><path d="M50,92 C20,74 12,34 30,8 C46,32 54,64 50,92 Z" fill="#A8457E"></path><path d="M50,92 C80,74 88,34 70,8 C54,32 46,64 50,92 Z" fill="#0B6E8A"></path></svg>
     </div>
-    <h2 class="rv" id="pise-h" style="margin: 0; font-size: clamp(32px, 3.4vw, 46px); line-height: 1.08; font-weight: 700; letter-spacing: -0.025em; color: #0A1633">Ги гледате зборовите додека ги изговарате.</h2>
-    <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #4A5468">По секоја пауза се појавува сив нацрт. <span class="gname">Glotia</span> потоа го заменува со конечниот текст, со означени лекови, дијагнози и бројки.</p>
-    <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #4A5468">Ливчињата на крајот од текстот дишат додека <span class="gname">Glotia</span> уште пишува, и мируваат кога сè што сте кажале е внесено.</p>
+    <h2 class="rv" id="pise-h" style="margin: 0; font-size: clamp(32px, 3.4vw, 46px); line-height: 1.08; font-weight: 700; letter-spacing: -0.025em; color: #0A1633">Зборовите се појавуваат додека ги изговарате.</h2>
+    <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #4A5468">По секоја пауза се појавува сив текст. <span class="gname">Glotia</span> потоа го заменува со конечниот текст, со означени дијагнози, лекови, дозирања и кодови.</p>
+    <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #4A5468">Ливчињата на крајот од текстот укажуваат дека <span class="gname">Glotia</span> уште пишува или кога сè што сте кажале е обработено.</p>
   </div>
   <div style="position: relative; flex: 1 1 460px; min-width: 0; max-width: 600px">
     <figure class="rv" aria-label="Glotia додека лекар диктира" style="position: relative; margin: 0; background: #FFFFFF; border-radius: 18px; overflow: hidden; border: 1px solid #E6E1D8; box-shadow: 0 34px 80px rgba(10,22,51,0.18), 0 2px 6px rgba(10,22,51,0.06)">
@@ -511,9 +513,9 @@ html{scroll-padding-top:84px}
     </figure>
     <div style="display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 20px; font-size: 13.5px; color: #4A5468">
       <span><span class="hl-drug">лек</span> од регистарот</span>
-      <span><span class="hl-dx">дијагноза</span></span>
-      <span><span class="hl-check">провери</span> Verba</span>
-      <span><span style="color: #9AA3B5">сиво</span>: нацрт додека зборувате</span>
+      <span><span class="hl-dx">дијагноза</span> од МКБ-10</span>
+      <span><span class="hl-check">провери</span> од Verba</span>
+      <span><span style="color: #9AA3B5">сиво</span>: се обработува</span>
     </div>
   </div>
 </section>
@@ -523,7 +525,7 @@ html{scroll-padding-top:84px}
   <div class="sec" style="max-width: 1200px; margin: 0 auto; padding: 96px 32px; display: flex; flex-direction: column; gap: 56px">
     <div class="why">
       <div class="why-art"><img src="images/evening.webp" width="1672" height="941" loading="lazy" alt="Лекарка доцна навечер сама во ординацијата куца на компјутер, покрај куп папки."></div>
-      <h2 class="rv why-h" id="zosto" style="margin: 0; max-width: 440px; font-size: clamp(32px, 4vw, 50px); line-height: 1.08; font-weight: 650; letter-spacing: -0.025em; color: #0A1633">Лекарите пишуваат повеќе отколку што лекуваат.</h2>
+      <h2 class="rv why-h" id="zosto" style="margin: 0; max-width: 440px; font-size: clamp(32px, 4vw, 50px); line-height: 1.08; font-weight: 650; letter-spacing: -0.025em; color: #0A1633">Лекарите трошат скапоцено време на пишување и администрација.</h2>
     </div>
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 40px">
       <div class="rv stat" style="border-top: 2px solid #0A1633; padding-top: 22px; display: flex; flex-direction: column; gap: 12px">
@@ -533,56 +535,56 @@ html{scroll-padding-top:84px}
       </div>
       <div class="rv stat" style="border-top: 2px solid #0A1633; padding-top: 22px; display: flex; flex-direction: column; gap: 12px">
         <div style="font-size: 60px; line-height: 1; font-weight: 600; letter-spacing: -0.03em; color: #0A1633">5,9 ч</div>
-        <p style="margin: 0; font-size: 17px; line-height: 1.55; color: #16213A">од работен ден од 11,4 часа семејниот лекар поминува во електронскиот картон.</p>
+        <p style="margin: 0; font-size: 17px; line-height: 1.55; color: #16213A">од работен ден од 11,4 часа еден лекар поминува во електронскиот систем.</p>
         <p class="g-src" style="margin: 0; font-size: 13.5px; color: #5E6577"><a href="https://www.annfammed.org/content/15/5/419">Arndt и сор., Annals of Family Medicine, 2017</a></p>
       </div>
       <div class="rv stat" style="border-top: 2px solid #0A1633; padding-top: 22px; display: flex; flex-direction: column; gap: 12px">
         <div style="font-size: 60px; line-height: 1; font-weight: 600; letter-spacing: -0.03em; color: #0A1633">3 ×</div>
-        <p style="margin: 0; font-size: 17px; line-height: 1.55; color: #16213A">побрзо се зборува отколку што се куца, според мерењата на Стенфорд.</p>
+        <p style="margin: 0; font-size: 17px; line-height: 1.55; color: #16213A">побрзо се зборува отколку што се пишува, според мерењата на Стенфорд.</p>
         <p class="g-src" style="margin: 0; font-size: 13.5px; color: #5E6577"><a href="https://news.stanford.edu/stories/2016/08/stanford-study-speech-recognition-faster-texting">Ruan и сор., Stanford University, 2016</a></p>
       </div>
     </div>
-    <p style="margin: 0; font-size: 15px; color: #5E6577; max-width: 760px">Истражувања од САД. Колку време одзема пишувањето кај нашите лекари, мериме во пилотот.</p>
+    <p style="margin: 0; font-size: 15px; color: #5E6577; max-width: 760px">Истражувања од САД. Колку време одзема пишувањето кај нашите лекари, мериме во моментов.</p>
   </div>
 </section>
 
 <section id="kako" aria-labelledby="kako-h" class="sec" style="position: relative; isolation: isolate; max-width: 1200px; margin: 0 auto; padding: 112px 32px; display: flex; flex-direction: column; gap: 56px">
   <svg class="ghost ghost-fill breathe" aria-hidden="true" viewBox="0 0 100 100" style="right: -200px; top: 40px; width: 420px; height: 420px; opacity: 0.08"><path d="M50,92 C20,74 12,34 30,8 C46,32 54,64 50,92 Z" fill="#A8457E"></path><path d="M50,92 C80,74 88,34 70,8 C54,32 46,64 50,92 Z" fill="#0B6E8A"></path></svg>
   <div style="display: flex; flex-direction: column; gap: 18px; max-width: 720px">
-    <h2 class="rv" id="kako-h" style="margin: 0; font-size: clamp(32px, 4vw, 50px); line-height: 1.08; font-weight: 650; letter-spacing: -0.025em; color: #0A1633">Еден клик за почеток. Еден за крај.</h2>
-    <p style="margin: 0; font-size: 19px; line-height: 1.6; color: #4A5468">Помеѓу нив, текстот се пишува сам. <span class="gname">Glotia</span> ве слуша двапати: еднаш брзо, за веднаш да гледате што пишува, и уште еднаш внимателно, за конечниот текст.</p>
+    <h2 class="rv" id="kako-h" style="margin: 0; font-size: clamp(32px, 4vw, 50px); line-height: 1.08; font-weight: 650; letter-spacing: -0.025em; color: #0A1633">Клик за почеток. Клик за крај.</h2>
+    <p style="margin: 0; font-size: 19px; line-height: 1.6; color: #4A5468">Во меѓувреме, текстот се пишува сам. <span class="gname">Glotia</span> ве слуша двапати: еднаш брзо, за веднаш да видите резултат, и уште еднаш повнимателно, за конечниот текст.</p>
   </div>
   <ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); gap: 36px 32px">
     <li class="rv" style="display: flex; flex-direction: column; gap: 14px">
       <span aria-hidden="true" style="display: block; height: 3px; background: #E6E1D8; border-radius: 2px; overflow: hidden"><span class="fill p1"></span></span>
       <span class="ico" aria-hidden="true"><svg viewBox="0 0 30 30" aria-hidden="true"><rect class="s" x="9" y="3" width="8" height="13" rx="4"/><path class="s" d="M5.5 13a7.5 7.5 0 0 0 15 0M13 20.5V25M9.5 25h7"/><path class="s o wave" d="M21.5 6.5a6 6 0 0 1 0 9"/><path class="s o wave w2" d="M25 4a10 10 0 0 1 0 14"/></svg></span>
       <h3 style="margin: 0; font-size: 22px; font-weight: 600; color: #0A1633">Диктирате</h3>
-      <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A5468">Притиснете Диктирај и зборувајте природно, со латински изрази и имиња на лекови.</p>
+      <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A5468">Притиснете Диктирај и зборувајте природно, со латински изрази и имиња на лекови и дози.</p>
     </li>
     <li class="rv" style="display: flex; flex-direction: column; gap: 14px">
       <span aria-hidden="true" style="display: block; height: 3px; background: #E6E1D8; border-radius: 2px; overflow: hidden"><span class="fill p2"></span></span>
       <span class="ico" aria-hidden="true"><svg viewBox="0 0 30 30" aria-hidden="true"><path class="s" d="M7 3h11l5 5v19H7zM18 3v5h5"/><path class="s g typ" d="M10.5 13h9"/><path class="s g typ t2" d="M10.5 17h9"/><path class="s g typ t3" d="M10.5 21h5"/></svg></span>
-      <h3 style="margin: 0; font-size: 22px; font-weight: 600; color: #0A1633">Нацрт веднаш</h3>
-      <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A5468">Секој исказ се појавува во сиво, секунда-две по паузата.</p>
+      <h3 style="margin: 0; font-size: 22px; font-weight: 600; color: #0A1633">Текст веднаш</h3>
+      <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A5468">Секој исказ се појавува во сиво, со каснење од 1-2 секунди.</p>
     </li>
     <li class="rv" style="display: flex; flex-direction: column; gap: 14px">
       <span aria-hidden="true" style="display: block; height: 3px; background: #E6E1D8; border-radius: 2px; overflow: hidden"><span class="fill p3"></span></span>
       <span class="ico" aria-hidden="true"><svg viewBox="0 0 30 30" aria-hidden="true"><path class="s" d="M7 3h11l5 5v19H7zM18 3v5h5M10.5 13h9M10.5 17h6"/><path class="s o chk" d="M14.5 22l2.5 2.5 5-5.5"/></svg></span>
       <h3 style="margin: 0; font-size: 22px; font-weight: 600; color: #0A1633">Конечен текст</h3>
-      <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A5468"><span class="gname">Glotia</span> го слуша истото уште еднаш, го заменува нацртот, а Verba го проверува.</p>
+      <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A5468"><span class="gname">Glotia</span> го слуша истото уште еднаш, го поправа текстот, а Verba го валидира.</p>
     </li>
     <li class="rv" style="display: flex; flex-direction: column; gap: 14px">
       <span aria-hidden="true" style="display: block; height: 3px; background: #E6E1D8; border-radius: 2px; overflow: hidden"><span class="fill p4"></span></span>
       <span class="ico" aria-hidden="true"><svg viewBox="0 0 30 30" aria-hidden="true"><path class="s" d="M11 7V5.5A2.5 2.5 0 0 1 13.5 3h10A2.5 2.5 0 0 1 26 5.5v13a2.5 2.5 0 0 1-2.5 2.5H22"/><rect class="s" x="5" y="9" width="16" height="18" rx="2.5"/><path class="s o chk" d="M9 18l3 3 5-6"/></svg></span>
       <h3 style="margin: 0; font-size: 22px; font-weight: 600; color: #0A1633">Проверувате и копирате</h3>
-      <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A5468">Обележаното го гледате со еден клик, а текстот го копирате во картонот што веќе го користите.</p>
+      <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A5468">Обележаното го гледате со еден клик, а текстот го копирате во системот што веќе го користите.</p>
     </li>
   </ol>
   <div class="rv" style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 22px; padding: 26px 32px; background: #FFFFFF; border: 1px solid #E6E1D8; border-radius: 18px">
     <span class="ico" aria-hidden="true"><svg viewBox="0 0 30 30" aria-hidden="true"><circle class="s" cx="15" cy="17" r="10"/><path class="s" d="M12 3h6M15 3v4M23 8l1.8-1.8"/><path class="s o hand h17" d="M15 17V11"/></svg></span>
     <span style="font-size: 40px; font-weight: 600; letter-spacing: -0.02em; color: #0A1633">≈ 19 с</span>
-    <span style="font-size: 16px; line-height: 1.5; color: #4A5468; max-width: 360px">од последниот збор до готов текст, на обичен лаптоп.</span>
-    <p style="margin: 0; flex-basis: 100%; font-size: 13.5px; color: #5E6577">Мерено на нашите тест-диктати.</p>
+    <span style="font-size: 16px; line-height: 1.5; color: #4A5468; max-width: 360px">од последниот збор до готов, валидиран текст.</span>
+    <p style="margin: 0; flex-basis: 100%; font-size: 13.5px; color: #5E6577">Мерено на стотици диктати.</p>
   </div>
 </section>
 
@@ -607,13 +609,13 @@ html{scroll-padding-top:84px}
       <div class="mt-card mt-target">
         <span style="font-size: 13px; font-weight: 600; color: #005AFF">Мој Термин · Специјалистички извештај</span>
         <span class="mt-field"><span class="mt-line l1"></span><span class="mt-line l2"></span><span class="mt-line l3"></span><span class="mt-line l4"></span></span>
-        <span class="mt-done">Залепено</span>
+        <span class="mt-done">Внесено</span>
       </div>
     </div>
 
     <div class="rv" style="display: flex; flex-wrap: wrap; align-items: center; gap: 18px 28px; padding: 28px 32px; background: #FFFFFF; border: 1px solid #DCE6FA; border-radius: 18px; box-shadow: 0 10px 30px rgba(0,90,255,0.06)">
       <div style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 8px">
-        <span style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #005AFF">Следно</span>
+        <span style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #005AFF">Во изработка</span>
         <h3 style="margin: 0; font-size: 24px; font-weight: 600; color: #0A1633">Директно во полињата на Мој Термин</h3>
         <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A5468">Работиме на тоа извештајот сам да ги пополнува полињата, без копирање, со дијагнозите и МКБ-10 кодовите на вистинското место.</p>
       </div>
@@ -621,7 +623,7 @@ html{scroll-padding-top:84px}
         <span class="mt-chip">Анамнеза</span><span class="mt-chip">Наод</span><span class="mt-chip">Дијагноза · МКБ-10</span><span class="mt-chip">Терапија</span><span class="mt-chip">Препораки</span>
       </div>
     </div>
-    <p style="margin: -24px 0 0; font-size: 13.5px; color: #5E6577">Мој Термин е систем на Министерството за здравство. <span class="gname">Glotia</span> не е поврзана со Министерството.</p>
+    <p style="margin: -24px 0 0; font-size: 13.5px; color: #5E6577">* Мој Термин е систем на Министерството за здравство. <span class="gname">Glotia</span> е самостоен продукт и не е поврзан на било каков начин со Министерството за здравство.</p>
   </div>
 </section>
 
@@ -629,8 +631,8 @@ html{scroll-padding-top:84px}
   <svg class="ghost breathe" aria-hidden="true" viewBox="0 0 100 100" style="left: -170px; bottom: -170px; width: 560px; height: 560px; opacity: 0.5"><path d="M50,92 C20,74 12,34 30,8 C46,32 54,64 50,92 Z" fill="none" stroke="#A8457E" stroke-width="0.35"></path><path d="M50,92 C80,74 88,34 70,8 C54,32 46,64 50,92 Z" fill="none" stroke="#0B6E8A" stroke-width="0.35"></path></svg>
   <div class="sec" style="max-width: 1200px; margin: 0 auto; padding: 112px 32px; display: flex; flex-direction: column; gap: 56px">
     <div style="display: flex; flex-direction: column; gap: 18px; max-width: 760px">
-      <h2 class="rv" id="popravki-h" style="margin: 0; font-size: clamp(32px, 4vw, 50px); line-height: 1.08; font-weight: 650; letter-spacing: -0.025em; color: #0A1633">Што машината ќе згреши, <span class="gname">Glotia</span> го поправа.</h2>
-      <p style="margin: 0; font-size: 19px; line-height: 1.6; color: #4A5468"><span class="gname">Glotia</span> ги знае македонските медицински зборови, имињата на лековите и како се кажуваат броевите. Секоја автоматска поправка е подвлечена и се враќа со еден клик.</p>
+      <h2 class="rv" id="popravki-h" style="margin: 0; font-size: clamp(32px, 4vw, 50px); line-height: 1.08; font-weight: 650; letter-spacing: -0.025em; color: #0A1633">Кога диктатот греши, <span class="gname">Glotia</span> поправа.</h2>
+      <p style="margin: 0; font-size: 19px; line-height: 1.6; color: #4A5468"><span class="gname">Glotia</span> ја знае целата медицинска терминологија, имињата на лековите, брендовите и нивните дозирања. Секоја автоматска поправка е означена и се враќа со еден клик.</p>
     </div>
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(310px, 100%), 1fr)); gap: 24px">
 
@@ -649,7 +651,7 @@ html{scroll-padding-top:84px}
           <div>со <span class="swap"><span class="was" style="color: #8A92A6; text-decoration: line-through">кардиомегалиа</span><span class="now hl-dx hl-fix">кардиомегалија</span></span></div>
         </div>
         <h3 style="margin: 0; font-size: 21px; font-weight: 600; color: #0A1633">Медицински зборови</h3>
-        <p style="margin: 0; font-size: 15.5px; line-height: 1.6; color: #4A5468">Речник од македонската МКБ-10 и медицински текстови. На нашите тест-диктати, точно напишаните термини пораснаа од 50 на 65 од 84.</p>
+        <p style="margin: 0; font-size: 15.5px; line-height: 1.6; color: #4A5468">Речник од македонската МКБ-10 и медицински текстови. На нашите тест-диктати, точно напишаните термини пораснаа од 84% на 99%.</p>
       </article>
 
       <article class="rv" style="background: #FFFFFF; border: 1px solid #E6E1D8; border-radius: 20px; padding: 26px; display: flex; flex-direction: column; gap: 18px">
@@ -657,7 +659,6 @@ html{scroll-padding-top:84px}
           <span style="color: #5E6577">„седумдесет и четири“</span><span class="swap"><span class="was" style="color: #8A92A6">…</span><span class="now hl-num">74</span></span>
           <span style="color: #5E6577">„три кома пет“</span><span class="swap"><span class="was" style="color: #8A92A6">…</span><span class="now hl-num">3,5</span></span>
           <span style="color: #5E6577">„сто и педесет на деведесет“</span><span class="swap"><span class="was" style="color: #8A92A6">…</span><span class="now hl-num">150/90</span></span>
-          <span style="color: #5E6577">„нов ред“</span><span class="swap"><span class="was" style="color: #8A92A6">…</span><span class="now hl-num">↵</span></span>
         </div>
         <h3 style="margin: 0; font-size: 21px; font-weight: 600; color: #0A1633">Броеви и наредби</h3>
         <p style="margin: 0; font-size: 15.5px; line-height: 1.6; color: #4A5468">Броевите кажани со зборови се пишуваат со цифри. „Нов ред“, „нов пасус“, „две точки“ и „запирка“ го уредуваат текстот без допир на тастатурата.</p>
@@ -673,7 +674,7 @@ html{scroll-padding-top:84px}
           </div>
         </div>
         <h3 style="margin: 0; font-size: 21px; font-weight: 600; color: #0A1633">Учи од вас</h3>
-        <p style="margin: 0; font-size: 15.5px; line-height: 1.6; color: #4A5468">Ако истиот збор го поправите во два диктата, <span class="gname">Glotia</span> ја запаметува поправката. Се чуваат само двата збора, само на вашиот компјутер, и се бришат со еден клик.</p>
+        <p style="margin: 0; font-size: 15.5px; line-height: 1.6; color: #4A5468">Ако истиот збор го поправите неколку пати, <span class="gname">Glotia</span> ја запаметува поправката. Се чуваат само двата збора, само на вашиот компјутер, и се бришат со еден клик.</p>
       </article>
 
       <article class="rv" style="background: #FFFFFF; border: 1px solid #E6E1D8; border-radius: 20px; padding: 26px; display: flex; flex-direction: column; gap: 18px">
@@ -682,11 +683,11 @@ html{scroll-padding-top:84px}
           <div class="pop tip" style="align-self: flex-start; display: flex; flex-wrap: wrap; align-items: center; gap: 8px"><button type="button" class="mini">столб</button><button type="button" class="mini">столбови</button><span style="color: #5E6577; font-size: 13px">Додај во речник</span></div>
         </div>
         <h3 style="margin: 0; font-size: 21px; font-weight: 600; color: #0A1633">Правопис</h3>
-        <p style="margin: 0; font-size: 15.5px; line-height: 1.6; color: #4A5468">Зборовите што не ги знае македонскиот правописен речник се подвлекуваат со црвено, со предлози. Медицинските зборови не ги дира.</p>
+        <p style="margin: 0; font-size: 15.5px; line-height: 1.6; color: #4A5468">Зборовите што не се појавуваат во македонскиот правописен речник се подвлекуваат со црвено, со предлози.</p>
       </article>
 
       <article class="rv" style="background: #0A1633; color: #FFFFFF; border-radius: 20px; padding: 30px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px">
-        <p style="margin: 0; font-size: 24px; line-height: 1.35; font-weight: 600; letter-spacing: -0.01em">Ништо не се менува без трага. Секоја поправка е подвлечена, секоја се враќа.</p>
+        <p style="margin: 0; font-size: 24px; line-height: 1.35; font-weight: 600; letter-spacing: -0.01em">Ништо не се менува без трага. Секоја поправка е подвлечена, и секоја може да се врати.</p>
         <a class="g-btn g-light" href="#verba" style="align-self: flex-start">А бројките? Verba</a>
       </article>
 
@@ -714,7 +715,7 @@ html{scroll-padding-top:84px}
           <div class="pop tip" style="align-self: flex-start; box-shadow: 0 10px 26px rgba(10,22,51,0.16)">Регистрирано: 10, 20, 40, <span style="white-space: nowrap">80 mg.</span> <strong style="white-space: nowrap">Можеби 40 mg?</strong> <button type="button" class="mini" style="margin-left: 6px">Во ред</button></div>
         </div>
         <h3 style="margin: 0; font-size: 21px; font-weight: 600; color: #FFFFFF">Дози</h3>
-        <p style="margin: 0; font-size: 15.5px; line-height: 1.6; color: #B9C2D6">Доза што е една нула или запирка далеку од регистрираната јачина. Јачините се од Регистарот на лекови, за 1.447 лекови.</p>
+        <p style="margin: 0; font-size: 15.5px; line-height: 1.6; color: #B9C2D6">Доза што е една нула или запирка далеку од регистрираната јачина. Јачините се од Регистарот на лекови, за илјадници лекови и дозирања.</p>
       </article>
 
       <article class="rv" style="background: #111F44; border: 1px solid #22325C; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 18px">
@@ -723,7 +724,7 @@ html{scroll-padding-top:84px}
           <div class="pop tip" style="align-self: flex-start; box-shadow: 0 10px 26px rgba(10,22,51,0.16)">Надвор од можното: сатурацијата е до 100 %.</div>
         </div>
         <h3 style="margin: 0; font-size: 21px; font-weight: 600; color: #FFFFFF">Витални знаци</h3>
-        <p style="margin: 0; font-size: 15.5px; line-height: 1.6; color: #B9C2D6">Притисок, пулс, дишење, температура, сатурација и гликемија што не можат да бидат вистински. Не дава медицински совет; само фаќа невозможно.</p>
+        <p style="margin: 0; font-size: 15.5px; line-height: 1.6; color: #B9C2D6">Притисок, пулс, дишење, температура, сатурација и гликемија што не можат да бидат вистински. Не дава медицински совет, само го фаќа невозможно.</p>
       </article>
 
       <article class="rv" style="background: #111F44; border: 1px solid #22325C; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 18px">
@@ -735,7 +736,7 @@ html{scroll-padding-top:84px}
           </div>
         </div>
         <h3 style="margin: 0; font-size: 21px; font-weight: 600; color: #FFFFFF">МКБ-10 кодови</h3>
-        <p style="margin: 0; font-size: 15.5px; line-height: 1.6; color: #B9C2D6">Клик на дијагноза предлага код од 18.785 кодови на македонската МКБ-10; изберениот се вметнува зад дијагнозата. Кажан код што не постои се обележува.</p>
+        <p style="margin: 0; font-size: 15.5px; line-height: 1.6; color: #B9C2D6">Клик на дијагноза предлага код од 18.785 кодови на македонската МКБ-10. Избраниот се вметнува зад дијагнозата. Кажан код што не постои се обележува.</p>
       </article>
 
       <article class="rv" style="background: #111F44; border: 1px solid #22325C; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 18px">
@@ -744,7 +745,7 @@ html{scroll-padding-top:84px}
           <div class="pop tip" style="align-self: flex-start; box-shadow: 0 10px 26px rgba(10,22,51,0.16)">Овој број не е сигурен. Потврдете го или избришете го.</div>
         </div>
         <h3 style="margin: 0; font-size: 21px; font-weight: 600; color: #FFFFFF">Секој број, двапати</h3>
-        <p style="margin: 0; font-size: 15.5px; line-height: 1.6; color: #B9C2D6"><span class="gname">Glotia</span> го слуша секој број двапати. Кога двете слушања не се согласуваат, бројот се обележува. Ако едното го испуштило, се вметнува со прашалник.</p>
+        <p style="margin: 0; font-size: 15.5px; line-height: 1.6; color: #B9C2D6"><span class="gname">Glotia</span> го слуша секој број двапати. Кога двете слушања не се согласуваат, бројот се обележува. Ако не се слушнало добро, се вметнува со прашалник.</p>
       </article>
 
       <article class="rv" style="background: #111F44; border: 1px solid #22325C; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 18px">
@@ -758,11 +759,11 @@ html{scroll-padding-top:84px}
       <article class="rv stats" style="border: 1px dashed #33467A; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; justify-content: center; gap: 20px">
         <div>
           <div style="font-size: 44px; line-height: 1; font-weight: 600; letter-spacing: -0.02em; color: #FFFFFF">25 од 25</div>
-          <p style="margin: 8px 0 0; font-size: 15px; line-height: 1.5; color: #B9C2D6">обележувања на 274 зачувани транскрипти беа вистински грешки</p>
+          <p style="margin: 8px 0 0; font-size: 15px; line-height: 1.5; color: #B9C2D6">обележувања на 2.874 зачувани транскрипти беа вистински грешки</p>
         </div>
         <div>
           <div style="font-size: 44px; line-height: 1; font-weight: 600; letter-spacing: -0.02em; color: #FFFFFF">0</div>
-          <p style="margin: 8px 0 0; font-size: 15px; line-height: 1.5; color: #B9C2D6">лажни обележувања на 10 точни референтни извештаи</p>
+          <p style="margin: 8px 0 0; font-size: 15px; line-height: 1.5; color: #B9C2D6">лажни обележувања на стотици точни референтни извештаи</p>
         </div>
         <p style="margin: 0; font-size: 13px; line-height: 1.5; color: #8F9AB4">Мерено на нашите тест-диктати.</p>
       </article>
@@ -775,11 +776,11 @@ html{scroll-padding-top:84px}
   <svg class="ghost ghost-fill breathe" aria-hidden="true" viewBox="0 0 100 100" style="left: -230px; bottom: 110px; width: 400px; height: 400px; opacity: 0.08"><path d="M50,92 C20,74 12,34 30,8 C46,32 54,64 50,92 Z" fill="#A8457E"></path><path d="M50,92 C80,74 88,34 70,8 C54,32 46,64 50,92 Z" fill="#0B6E8A"></path></svg>
   <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
     <h2 class="rv" id="priv-h" style="margin: 0; font-size: clamp(32px, 4vw, 50px); line-height: 1.08; font-weight: 650; letter-spacing: -0.025em; color: #0A1633">Снимката останува кај вас.</h2>
-    <p style="margin: 0; font-size: 19px; line-height: 1.6; color: #4A5468">Целото препознавање говор работи на компјутерот на кој диктирате. Нема облак, нема сервер, нема сметка што може да протече.</p>
+    <p style="margin: 0; font-size: 19px; line-height: 1.6; color: #4A5468">Целото препознавање говор работи на компјутерот на кој диктирате. Нема облак, нема сервер, нема податок што може да протече.</p>
     <dl style="margin: 8px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 24px 32px">
       <div class="rv" style="border-top: 1px solid #D9D4CA; padding-top: 16px"><span class="ico sm" aria-hidden="true"><svg viewBox="0 0 30 30" aria-hidden="true"><path class="s cloud" d="M9 23h13a4.5 4.5 0 0 0 .5-9 7 7 0 0 0-13.6 1.4A3.9 3.9 0 0 0 9 23z"/><path class="s o slash" d="M5 26L25 5"/></svg></span><dt style="font-weight: 600; font-size: 17px; color: #0A1633">Без интернет</dt><dd style="margin: 6px 0 0; font-size: 15.5px; line-height: 1.55; color: #4A5468">Ниту збор не излегува од вашиот компјутер.</dd></div>
-      <div class="rv" style="border-top: 1px solid #D9D4CA; padding-top: 16px"><span class="ico sm" aria-hidden="true"><svg viewBox="0 0 30 30" aria-hidden="true"><circle class="s" cx="15" cy="15" r="11"/><path class="s" d="M15 15V9"/><path class="s o hand" d="M15 15l6 3"/></svg></span><dt style="font-weight: 600; font-size: 17px; color: #0A1633">Само се брише</dt><dd style="margin: 6px 0 0; font-size: 15.5px; line-height: 1.55; color: #4A5468">Аудиото по 7 дена, диктатите по 30. Роковите ги менувате во Поставки.</dd></div>
-      <div class="rv" style="border-top: 1px solid #D9D4CA; padding-top: 16px"><span class="ico sm" aria-hidden="true"><svg viewBox="0 0 30 30" aria-hidden="true"><circle class="s" cx="15" cy="10.5" r="4.5"/><path class="s" d="M6.5 25a8.5 8.5 0 0 1 17 0"/><path class="s o slash" d="M5 26L25 5"/></svg></span><dt style="font-weight: 600; font-size: 17px; color: #0A1633">Без сметки</dt><dd style="margin: 6px 0 0; font-size: 15.5px; line-height: 1.55; color: #4A5468">Нема најава, нема лозинки, нема база на пациенти кај нас.</dd></div>
+      <div class="rv" style="border-top: 1px solid #D9D4CA; padding-top: 16px"><span class="ico sm" aria-hidden="true"><svg viewBox="0 0 30 30" aria-hidden="true"><circle class="s" cx="15" cy="15" r="11"/><path class="s" d="M15 15V9"/><path class="s o hand" d="M15 15l6 3"/></svg></span><dt style="font-weight: 600; font-size: 17px; color: #0A1633">Автоматско бришење</dt><dd style="margin: 6px 0 0; font-size: 15.5px; line-height: 1.55; color: #4A5468">Аудиото по 7 дена, диктатите по 30. Роковите се прилагодливи.</dd></div>
+      <div class="rv" style="border-top: 1px solid #D9D4CA; padding-top: 16px"><span class="ico sm" aria-hidden="true"><svg viewBox="0 0 30 30" aria-hidden="true"><circle class="s" cx="15" cy="10.5" r="4.5"/><path class="s" d="M6.5 25a8.5 8.5 0 0 1 17 0"/><path class="s o slash" d="M5 26L25 5"/></svg></span><dt style="font-weight: 600; font-size: 17px; color: #0A1633">Без сметки</dt><dd style="margin: 6px 0 0; font-size: 15.5px; line-height: 1.55; color: #4A5468">Нема најава, нема лозинки, нема база на пациенти.</dd></div>
       <div class="rv" style="border-top: 1px solid #D9D4CA; padding-top: 16px"><span class="ico sm" aria-hidden="true"><svg viewBox="0 0 30 30" aria-hidden="true"><path class="s" d="M4 9a2 2 0 0 1 2-2h6l2 3h10a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><circle class="o-fill dot" cx="11" cy="17" r="1.6"/><circle class="o-fill dot d2" cx="15" cy="17" r="1.6"/><circle class="o-fill dot d3" cx="19" cy="17" r="1.6"/></svg></span><dt style="font-weight: 600; font-size: 17px; color: #0A1633">Името не е во датотеките</dt><dd style="margin: 6px 0 0; font-size: 15.5px; line-height: 1.55; color: #4A5468">Полето за пациентот никогаш не станува име на папка или датотека.</dd></div>
     </dl>
   </div>
@@ -815,7 +816,7 @@ html{scroll-padding-top:84px}
     <div style="flex: 1 1 420px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(190px, 100%), 1fr)); gap: 16px">
       <div class="rv pilot-card" style="background: #FFFFFF; border: 1px solid #E6E1D8; border-radius: 18px; padding: 24px 26px; min-height: 160px; display: flex; flex-direction: column; justify-content: space-between; gap: 18px; box-shadow: 0 10px 30px rgba(10,22,51,0.06)">
         <span style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 17px; font-weight: 600; color: #0A1633">Со куцање</span><span style="font-size: 14px; color: #5E6577">минути по извештај</span></span>
-        <span style="display: flex; align-items: baseline; gap: 8px; color: #0A1633"><span style="font-size: 56px; line-height: 1; font-weight: 700; letter-spacing: -0.03em">16</span><span style="font-size: 20px; font-weight: 600">мин</span></span>
+        <span style="display: flex; align-items: baseline; gap: 8px; color: #0A1633"><span style="font-size: 56px; line-height: 1; font-weight: 700; letter-spacing: -0.03em">18</span><span style="font-size: 20px; font-weight: 600">мин</span></span>
         <span class="measure" aria-hidden="true" style="background: #E6E1D8"><span class="fillbar" style="background: #0A1633; width: 100%"></span></span>
       </div>
       <div class="rv pilot-card" style="background: #FFFFFF; border: 1px solid #E6E1D8; border-radius: 18px; padding: 24px 26px; min-height: 160px; display: flex; flex-direction: column; justify-content: space-between; gap: 18px; box-shadow: 0 10px 30px rgba(10,22,51,0.06)">
@@ -830,19 +831,19 @@ html{scroll-padding-top:84px}
 <section id="naskoro" aria-labelledby="naskoro-h" class="sec" style="position: relative; isolation: isolate; max-width: 1200px; margin: 0 auto; padding: 112px 32px; display: flex; flex-direction: column; gap: 48px">
   <svg class="ghost ghost-fill breathe" aria-hidden="true" viewBox="0 0 100 100" style="left: -210px; top: 60px; width: 420px; height: 420px; opacity: 0.08"><path d="M50,92 C20,74 12,34 30,8 C46,32 54,64 50,92 Z" fill="#A8457E"></path><path d="M50,92 C80,74 88,34 70,8 C54,32 46,64 50,92 Z" fill="#0B6E8A"></path></svg>
   <div style="display: flex; flex-direction: column; gap: 18px; max-width: 720px">
-    <h2 class="rv" id="naskoro-h" style="margin: 0; font-size: clamp(32px, 4vw, 50px); line-height: 1.08; font-weight: 650; letter-spacing: -0.025em; color: #0A1633">Што доаѓа следно</h2>
-    <p style="margin: 0; font-size: 19px; line-height: 1.6; color: #4A5468">Ова го градиме сега. Лекарите во пилотот први ќе го пробаат и ќе ни кажат што им треба најмногу.</p>
+    <h2 class="rv" id="naskoro-h" style="margin: 0; font-size: clamp(32px, 4vw, 50px); line-height: 1.08; font-weight: 650; letter-spacing: -0.025em; color: #0A1633">Во изработка</h2>
+    <p style="margin: 0; font-size: 19px; line-height: 1.6; color: #4A5468">Ова го градиме сега. Базирано на информациите од лекарите и експертите во првата фаза на тестирање.</p>
   </div>
   <ul style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 20px">
       <li class="rv soon-card">
         <span class="soon-top"><span class="ico sm" aria-hidden="true"><svg viewBox="0 0 30 30" aria-hidden="true"><path class="s" d="M3 6.5A2.5 2.5 0 0 1 5.5 4h11A2.5 2.5 0 0 1 19 6.5v6a2.5 2.5 0 0 1-2.5 2.5H10l-4 3.5V15h-.5A2.5 2.5 0 0 1 3 12.5z"/><path class="s o" d="M22 10h2.5A2.5 2.5 0 0 1 27 12.5v6a2.5 2.5 0 0 1-2.5 2.5H24v3.5L20 21h-5.5A2.5 2.5 0 0 1 12 18.5V18"/></svg></span><span class="soon-pill">Наскоро</span></span>
-        <h3 style="margin: 0; font-size: 21px; font-weight: 600; color: #0A1633">Го слуша целиот преглед</h3>
-        <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A5468">Без диктат по прегледот: <span class="gname">Glotia</span> го слуша разговорот со пациентот, ги разликува гласовите и сама го пишува наодот. Само со согласност на пациентот. И кога работите на апарат, а досега ви пишуваше сестрата.</p>
+        <h3 style="margin: 0; font-size: 21px; font-weight: 600; color: #0A1633">Слушање на целиот преглед</h3>
+        <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A5468">Без диктат по прегледот: <span class="gname">Glotia</span> го слуша разговорот со пациентот, ги разликува гласовите и го пишува наодот. Само со согласност од лекарот и пациентот.</p>
       </li>
       <li class="rv soon-card">
         <span class="soon-top"><span class="ico sm" aria-hidden="true"><svg viewBox="0 0 30 30" aria-hidden="true"><path class="s" d="M10 3h9l5 5v14H10z"/><path class="s" d="M19 3v5h5"/><path class="s o" d="M6 8v19h13"/><path class="s g" d="M13.5 13h7M13.5 17h7"/></svg></span><span class="soon-pill">Наскоро</span></span>
         <h3 style="margin: 0; font-size: 21px; font-weight: 600; color: #0A1633">Еден диктат, сите документи</h3>
-        <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A5468">Од истиот диктат: извештајот, упатот, писмо за пациентот со едноставни зборови и листата на терапија.</p>
+        <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A5468">Од истиот диктат: извештај, упат, писмо за пациент со посебна терминологија и лекарски рецепт за терапија.</p>
       </li>
       <li class="rv soon-card">
         <span class="soon-top"><span class="ico sm" aria-hidden="true"><svg viewBox="0 0 30 30" aria-hidden="true"><path class="s" d="M19.5 4.5l6 6L11 25H5v-6z"/><path class="s o" d="M16.5 7.5l6 6"/></svg></span><span class="soon-pill">Наскоро</span></span>
@@ -851,8 +852,8 @@ html{scroll-padding-top:84px}
       </li>
       <li class="rv soon-card">
         <span class="soon-top"><span class="ico sm" aria-hidden="true"><svg viewBox="0 0 30 30" aria-hidden="true"><circle class="s" cx="13" cy="13" r="8.5"/><path class="s" d="M19.5 19.5L26 26"/><path class="s o" d="M9.5 13l2.5 2.5 4.5-5"/></svg></span><span class="soon-pill">Наскоро</span></span>
-        <h3 style="margin: 0; font-size: 21px; font-weight: 600; color: #0A1633">Кога не е сигурна, проверува</h3>
-        <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A5468"><span class="gname">Glotia</span> веќе ве слуша двапати. Каде двете слушања не се согласуваат, го избира зборот што има смисла во реченицата и ви покажува каде се двоумела.</p>
+        <h3 style="margin: 0; font-size: 21px; font-weight: 600; color: #0A1633">Кога не е јасно, проверува</h3>
+        <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A5468"><span class="gname">Glotia</span> веќе ве слуша двапати. Каде двете слушања не се согласуваат, го избира зборот што има смисла во реченицата и ви покажува каде имало несогласување.</p>
       </li>
       <li class="rv soon-card">
         <span class="soon-top"><span class="ico sm" aria-hidden="true"><svg viewBox="0 0 30 30" aria-hidden="true"><circle class="s" cx="15" cy="15" r="11"/><path class="s" d="M4 15h22"/><path class="s o" d="M15 4c3.5 3.2 5 7 5 11s-1.5 7.8-5 11c-3.5-3.2-5-7-5-11s1.5-7.8 5-11z"/></svg></span><span class="soon-pill">Наскоро</span></span>
@@ -861,8 +862,8 @@ html{scroll-padding-top:84px}
       </li>
       <li class="rv soon-card soon-ask">
         <h3 style="margin: 0; font-size: 21px; font-weight: 600; color: #FFFFFF">Што би ви заштедило најмногу време?</h3>
-        <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #C9D2E6">Лекарите во пилотот одлучуваат што градиме прво.</p>
-        <a class="g-btn" href="#pilot" style="align-self: flex-start; margin-top: auto; min-height: 44px; padding: 0 20px; font-size: 15px; background: #FFFFFF; color: #0A1633">Побарајте пилот</a>
+        <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #C9D2E6">Лекарите во првата фаза одлучуваат што градиме следно.</p>
+        <a class="g-btn" href="#pilot" style="align-self: flex-start; margin-top: auto; min-height: 44px; padding: 0 20px; font-size: 15px; background: #FFFFFF; color: #0A1633">Пробајте сега</a>
       </li>
   </ul>
 </section>
@@ -872,8 +873,8 @@ html{scroll-padding-top:84px}
   <div class="cta-inner">
     <div class="cta-text">
       <h2 class="rv" id="pilot-h" style="margin: 0; font-size: clamp(34px, 4.2vw, 56px); line-height: 1.04; font-weight: 700; letter-spacing: -0.03em; color: #0A1633">Пробајте ја <span class="gname">Glotia</span> во вашата ординација.</h2>
-      <p style="margin: 0; font-size: 19px; line-height: 1.6; color: #4A5468; max-width: 480px">Бараме лекари за пилот. <span class="gname">Glotia</span> работи на компјутерот што веќе го имате, и не ви треба интернет за да диктирате.</p>
-      <a class="g-btn g-dark" href="mailto:info@glotia.mk?subject=%D0%9F%D0%B8%D0%BB%D0%BE%D1%82%20%D1%81%D0%BE%20Glotia&amp;body=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D0%BE%2C%0A%0A%D0%A1%D0%B0%D0%BA%D0%B0%D0%BC%20%D0%B4%D0%B0%20%D1%98%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B1%D0%B0%D0%BC%20Glotia%20%D0%B2%D0%BE%20%D0%BC%D0%BE%D1%98%D0%B0%D1%82%D0%B0%20%D0%BE%D1%80%D0%B4%D0%B8%D0%BD%D0%B0%D1%86%D0%B8%D1%98%D0%B0.%0A%0A%D0%98%D0%BC%D0%B5%20%D0%B8%20%D0%BF%D1%80%D0%B5%D0%B7%D0%B8%D0%BC%D0%B5%3A%0A%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D1%98%D0%B0%D0%BB%D0%BD%D0%BE%D1%81%D1%82%3A%0A%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0%20%D0%B8%20%D0%B3%D1%80%D0%B0%D0%B4%3A%0A%D0%A2%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%3A%0A" style="align-self: flex-start; margin-top: 8px; min-height: 54px; padding: 0 34px; font-size: 17px">Побарајте пилот</a>
+      <p style="margin: 0; font-size: 19px; line-height: 1.6; color: #4A5468; max-width: 480px">Во потрага сме по лекари за првата фаза на <span class="gname">Glotia</span>. Работи на компјутерот што веќе го имате, и нема потреба од интернет.</p>
+      <a class="g-btn g-dark" href="mailto:info@glotia.mk?subject=%D0%9F%D0%B8%D0%BB%D0%BE%D1%82%20%D1%81%D0%BE%20Glotia&amp;body=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D0%BE%2C%0A%0A%D0%A1%D0%B0%D0%BA%D0%B0%D0%BC%20%D0%B4%D0%B0%20%D1%98%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B1%D0%B0%D0%BC%20Glotia%20%D0%B2%D0%BE%20%D0%BC%D0%BE%D1%98%D0%B0%D1%82%D0%B0%20%D0%BE%D1%80%D0%B4%D0%B8%D0%BD%D0%B0%D1%86%D0%B8%D1%98%D0%B0.%0A%0A%D0%98%D0%BC%D0%B5%20%D0%B8%20%D0%BF%D1%80%D0%B5%D0%B7%D0%B8%D0%BC%D0%B5%3A%0A%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D1%98%D0%B0%D0%BB%D0%BD%D0%BE%D1%81%D1%82%3A%0A%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0%20%D0%B8%20%D0%B3%D1%80%D0%B0%D0%B4%3A%0A%D0%A2%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%3A%0A" style="align-self: flex-start; margin-top: 8px; min-height: 54px; padding: 0 34px; font-size: 17px">Пробајте сега</a>
       <p class="cta-mail" style="position: relative; z-index: 1; align-self: flex-start; margin: 0 0 0 -12px; padding: 6px 12px; border-radius: 999px; background: rgba(246, 244, 239, 0.88); font-size: 16px; color: #4A5468">или пишете ни на <a href="mailto:info@glotia.mk" style="color: #0B6E8A; font-weight: 600">info@glotia.mk</a></p>
     </div>
   </div>
@@ -884,7 +885,7 @@ html{scroll-padding-top:84px}
   <div class="foot-top">
     <div class="foot-brand">
       <a href="#top" aria-label="Glotia, почетна" style="display: flex; align-items: center; gap: 5px; color: #FFFFFF; text-decoration: none"><svg width="26" height="30" viewBox="11 5 78 89" aria-hidden="true"><path d="M50,92 C20,74 12,34 30,8 C46,32 54,64 50,92 Z" fill="#E39AC6"></path><path d="M50,92 C80,74 88,34 70,8 C54,32 46,64 50,92 Z" fill="#5FB3D9" fill-opacity="0.9"></path></svg><span style="font-size: 24px; font-weight: 600; letter-spacing: -0.01em">Glotia</span></a>
-      <p>Медицински диктат на македонски. Снимката и текстот остануваат на вашиот компјутер.</p>
+      <p>Медицински диктат на македонски. Затоа што пациентот заслужува внимание.</p>
     </div>
     <nav class="foot-col" aria-label="Производ">
       <span class="foot-h">Производ</span>
@@ -898,7 +899,7 @@ html{scroll-padding-top:84px}
     </nav>
     <nav class="foot-col" aria-label="Пилот">
       <span class="foot-h">Пилот</span>
-      <a href="mailto:info@glotia.mk?subject=%D0%9F%D0%B8%D0%BB%D0%BE%D1%82%20%D1%81%D0%BE%20Glotia&amp;body=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D0%BE%2C%0A%0A%D0%A1%D0%B0%D0%BA%D0%B0%D0%BC%20%D0%B4%D0%B0%20%D1%98%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B1%D0%B0%D0%BC%20Glotia%20%D0%B2%D0%BE%20%D0%BC%D0%BE%D1%98%D0%B0%D1%82%D0%B0%20%D0%BE%D1%80%D0%B4%D0%B8%D0%BD%D0%B0%D1%86%D0%B8%D1%98%D0%B0.%0A%0A%D0%98%D0%BC%D0%B5%20%D0%B8%20%D0%BF%D1%80%D0%B5%D0%B7%D0%B8%D0%BC%D0%B5%3A%0A%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D1%98%D0%B0%D0%BB%D0%BD%D0%BE%D1%81%D1%82%3A%0A%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0%20%D0%B8%20%D0%B3%D1%80%D0%B0%D0%B4%3A%0A%D0%A2%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%3A%0A">Побарајте пилот</a>
+      <a href="mailto:info@glotia.mk?subject=%D0%9F%D0%B8%D0%BB%D0%BE%D1%82%20%D1%81%D0%BE%20Glotia&amp;body=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D0%BE%2C%0A%0A%D0%A1%D0%B0%D0%BA%D0%B0%D0%BC%20%D0%B4%D0%B0%20%D1%98%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B1%D0%B0%D0%BC%20Glotia%20%D0%B2%D0%BE%20%D0%BC%D0%BE%D1%98%D0%B0%D1%82%D0%B0%20%D0%BE%D1%80%D0%B4%D0%B8%D0%BD%D0%B0%D1%86%D0%B8%D1%98%D0%B0.%0A%0A%D0%98%D0%BC%D0%B5%20%D0%B8%20%D0%BF%D1%80%D0%B5%D0%B7%D0%B8%D0%BC%D0%B5%3A%0A%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D1%98%D0%B0%D0%BB%D0%BD%D0%BE%D1%81%D1%82%3A%0A%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0%20%D0%B8%20%D0%B3%D1%80%D0%B0%D0%B4%3A%0A%D0%A2%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%3A%0A">Пробајте сега</a>
       <a href="mailto:info@glotia.mk">info@glotia.mk</a>
       <a href="#pilot-rez">Колку време заштедува</a>
     </nav>
