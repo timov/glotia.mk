@@ -373,6 +373,33 @@ a{color:#0B6E8A}a:hover{color:#08546A}
 .g-root *{animation:none !important}
 .dr:not(.d5),.was,.menu{display:none}
 }
+/* moving parts: the strip of what Glotia marks, the steps that play themselves, the headline that fills as you read, the wordmark in the footer */
+.ticker{background:#FFFFFF;border-top:1px solid #E6E1D8;border-bottom:1px solid #E6E1D8;padding:34px 0 38px;display:flex;flex-direction:column;gap:12px;overflow:hidden}
+.ticker-cap{margin:0 auto 8px;max-width:1200px;width:100%;box-sizing:border-box;padding:0 32px;font-size:15px;line-height:1.5;color:#5E6577;text-align:center}
+.tk-row{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.tk-track{display:flex;width:max-content}
+.tk-group{display:flex;gap:10px;padding-right:10px}
+.tk{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;font-size:15.5px;line-height:1.4;color:#2A3348;background:#F6F4EF;border:1px solid #E6E1D8;border-radius:999px;padding:8px 15px}
+.steps-live>li{cursor:pointer}
+.steps-live .fill{animation:none !important;transform:scaleX(0)}
+.steps-live>li.done .fill{transform:scaleX(1)}
+.steps-live>li.on .fill{animation:stepfill 5.5s linear forwards !important}
+@keyframes stepfill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.steps-live>li>:not(:first-child){transition:opacity .45s ease}
+.steps-live>li:not(.on)>:not(:first-child){opacity:.38}
+.steps-live>li:focus-visible{outline:2px solid #0B6E8A;outline-offset:8px;border-radius:6px}
+.wfill .w{color:#C3C8D3;transition:color .35s ease}
+.wfill .w.lit{color:#0A1633}
+.foot-word{max-width:1200px;margin:0 auto;padding:4px 32px 10px;box-sizing:border-box;display:flex;align-items:center;gap:.04em;font-size:clamp(64px,19vw,250px);font-weight:700;letter-spacing:-.055em;line-height:1;user-select:none;-webkit-user-select:none}
+.fw-mark{height:.74em;width:auto;flex:none}
+.fw-text{--mx:28%;--my:42%;color:transparent;background:radial-gradient(circle at var(--mx) var(--my),#F4C4E0 0,#E39AC6 10%,#5FB3D9 26%,#22325C 58%);-webkit-background-clip:text;background-clip:text;padding:0 .04em .1em 0}
+@media (prefers-reduced-motion:no-preference){
+.tk-track{animation:tk 70s linear infinite}
+.tk-row.rev .tk-track{animation-duration:84s;animation-direction:reverse}
+.tk-row:hover .tk-track{animation-play-state:paused}
+@keyframes tk{to{transform:translateX(-50%)}}
+}
+@media (max-width:720px){.ticker{padding:26px 0 30px}.ticker-cap{padding:0 24px;font-size:14px}.tk{font-size:14.5px;padding:7px 13px}.foot-word{padding:0 24px 6px}}
 /* a real website: smooth jumps from the menu, a shadow under the bar once you scroll, the section you are in marked */
 :root{color-scheme:light}
 html{scroll-padding-top:84px}
@@ -441,6 +468,12 @@ html{scroll-padding-top:84px}
       </div>
     </div>
   </div>
+</section>
+
+<section class="ticker" aria-label="Што препознава Glotia">
+  <p class="ticker-cap">Лекови, дијагнози, шифри и бројки, обележани додека зборувате.</p>
+  <div class="tk-row"><div class="tk-track"><div class="tk-group"><span class="tk"><span class="hl-drug">амлодипин</span> <span class="hl-num">5 mg</span></span><span class="tk"><span class="hl-dx">хипертензија</span> <span class="hl-num">(I10)</span></span><span class="tk">КП <span class="hl-num">150/90 mmHg</span></span><span class="tk"><span class="hl-drug">метформин</span> <span class="hl-num">1000 mg</span></span><span class="tk"><span class="hl-dx">дијабетес мелитус тип 2</span> <span class="hl-num">(E11)</span></span><span class="tk">сатурација <span class="hl-num">94 %</span></span><span class="tk"><span class="hl-drug">бисопролол</span> <span class="hl-num">2,5 mg</span></span><span class="tk"><span class="hl-dx">атријална фибрилација</span> <span class="hl-num">(I48)</span></span><span class="tk">пулс <span class="hl-num">88/мин</span></span><span class="tk"><span class="hl-drug">аторвастатин</span> <span class="hl-num">20 mg</span></span></div><div class="tk-group" aria-hidden="true"><span class="tk"><span class="hl-drug">амлодипин</span> <span class="hl-num">5 mg</span></span><span class="tk"><span class="hl-dx">хипертензија</span> <span class="hl-num">(I10)</span></span><span class="tk">КП <span class="hl-num">150/90 mmHg</span></span><span class="tk"><span class="hl-drug">метформин</span> <span class="hl-num">1000 mg</span></span><span class="tk"><span class="hl-dx">дијабетес мелитус тип 2</span> <span class="hl-num">(E11)</span></span><span class="tk">сатурација <span class="hl-num">94 %</span></span><span class="tk"><span class="hl-drug">бисопролол</span> <span class="hl-num">2,5 mg</span></span><span class="tk"><span class="hl-dx">атријална фибрилација</span> <span class="hl-num">(I48)</span></span><span class="tk">пулс <span class="hl-num">88/мин</span></span><span class="tk"><span class="hl-drug">аторвастатин</span> <span class="hl-num">20 mg</span></span></div></div></div>
+  <div class="tk-row rev"><div class="tk-track"><div class="tk-group"><span class="tk"><span class="hl-drug">пантопразол</span> <span class="hl-num">40 mg</span></span><span class="tk"><span class="hl-dx">гастритис</span> <span class="hl-num">(K29)</span></span><span class="tk">температура <span class="hl-num">38,2 °C</span></span><span class="tk"><span class="hl-drug">амоксицилин</span> <span class="hl-num">875 mg</span></span><span class="tk"><span class="hl-dx">пневмонија</span> <span class="hl-num">(J18)</span></span><span class="tk">гликемија <span class="hl-num">7,8 mmol/l</span></span><span class="tk"><span class="hl-drug">левотироксин</span> <span class="hl-num">50 mcg</span></span><span class="tk"><span class="hl-dx">хипотироидизам</span> <span class="hl-num">(E03)</span></span><span class="tk"><span class="hl-drug">ибупрофен</span> <span class="hl-num">400 mg</span></span><span class="tk"><span class="hl-dx">астма</span> <span class="hl-num">(J45)</span></span></div><div class="tk-group" aria-hidden="true"><span class="tk"><span class="hl-drug">пантопразол</span> <span class="hl-num">40 mg</span></span><span class="tk"><span class="hl-dx">гастритис</span> <span class="hl-num">(K29)</span></span><span class="tk">температура <span class="hl-num">38,2 °C</span></span><span class="tk"><span class="hl-drug">амоксицилин</span> <span class="hl-num">875 mg</span></span><span class="tk"><span class="hl-dx">пневмонија</span> <span class="hl-num">(J18)</span></span><span class="tk">гликемија <span class="hl-num">7,8 mmol/l</span></span><span class="tk"><span class="hl-drug">левотироксин</span> <span class="hl-num">50 mcg</span></span><span class="tk"><span class="hl-dx">хипотироидизам</span> <span class="hl-num">(E03)</span></span><span class="tk"><span class="hl-drug">ибупрофен</span> <span class="hl-num">400 mg</span></span><span class="tk"><span class="hl-dx">астма</span> <span class="hl-num">(J45)</span></span></div></div></div>
 </section>
 
 <section id="pise" aria-labelledby="pise-h" class="sec" style="max-width: 1200px; margin: 0 auto; padding: 24px 32px 112px; display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
@@ -884,8 +917,9 @@ html{scroll-padding-top:84px}
   </ul>
 </section>
 
-<section id="ceni" aria-labelledby="ceni-h" class="sec" style="position: relative; isolation: isolate; max-width: 1200px; margin: 0 auto; padding: 112px 32px; display: flex; flex-direction: column; gap: 32px">
+<section id="ceni" aria-labelledby="ceni-h" style="position: relative; isolation: isolate; overflow: clip; background: #FFFFFF; border-top: 1px solid #E6E1D8; border-bottom: 1px solid #E6E1D8">
   <svg class="ghost breathe" aria-hidden="true" viewBox="0 0 100 100" style="right: -170px; top: 40px; width: 400px; height: 400px; opacity: 0.4"><path d="M50,92 C20,74 12,34 30,8 C46,32 54,64 50,92 Z" fill="none" stroke="#A8457E" stroke-width="0.35"></path><path d="M50,92 C80,74 88,34 70,8 C54,32 46,64 50,92 Z" fill="none" stroke="#0B6E8A" stroke-width="0.35"></path></svg>
+  <div class="sec" style="max-width: 1200px; margin: 0 auto; padding: 112px 32px; display: flex; flex-direction: column; gap: 32px">
   <div style="display: flex; flex-direction: column; gap: 18px; max-width: 720px; margin-bottom: 12px">
     <h2 class="rv" id="ceni-h" style="margin: 0; font-size: clamp(32px, 4vw, 50px); line-height: 1.08; font-weight: 650; letter-spacing: -0.025em; color: #0A1633">Цени</h2>
     <p style="margin: 0; font-size: 19px; line-height: 1.6; color: #4A5468">Месечно, без договор на подолг рок. Секој план го содржи сè од претходниот. Диктатот е секогаш неограничен: се пишува на вашиот компјутер.</p>
@@ -924,6 +958,7 @@ html{scroll-padding-top:84px}
     </li>
   </ul>
   <p style="margin: 0; font-size: 14px; color: #5E6577">Цените се без ДДВ. Воведната цена важи за првите корисници.</p>
+  </div>
 </section>
 
 <section id="pilot" aria-labelledby="pilot-h" class="cta">
@@ -963,6 +998,7 @@ html{scroll-padding-top:84px}
       <a href="#ceni">Цени</a>
     </nav>
   </div>
+  <div class="foot-word" aria-hidden="true"><svg class="fw-mark" viewBox="11 5 78 89"><path d="M50,92 C20,74 12,34 30,8 C46,32 54,64 50,92 Z" fill="#E39AC6"></path><path d="M50,92 C80,74 88,34 70,8 C54,32 46,64 50,92 Z" fill="#5FB3D9" fill-opacity="0.9"></path></svg><span class="fw-text">Glotia</span></div>
   <div class="foot-bottom">
     <span>© 2026 <span class="gname">Glotia</span>. Сите права се задржани.</span>
     <span>Направено во Македонија · glotia.mk</span>
@@ -989,6 +1025,81 @@ html{scroll-padding-top:84px}
   for (const a of links) {
     const target = document.getElementById(a.getAttribute("href").slice(1));
     if (target) marker.observe(target);
+  }
+}
+</script>
+<script>
+{
+  const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  // the four steps play in turn; a click or Enter jumps to one
+  const ol = document.querySelector("#kako ol");
+  if (ol && !calm) {
+    const items = [...ol.children];
+    let cur = 0, timer = 0, seen = false;
+    ol.classList.add("steps-live");
+    const go = (i) => {
+      cur = i;
+      items.forEach((li, k) => {
+        li.classList.toggle("done", k < i);
+        li.classList.remove("on");
+        if (k === i) li.setAttribute("aria-current", "step"); else li.removeAttribute("aria-current");
+      });
+      void items[i].offsetWidth;
+      items[i].classList.add("on");
+      clearTimeout(timer);
+      if (seen) timer = setTimeout(() => go((cur + 1) % items.length), 5500);
+    };
+    items.forEach((li, k) => {
+      li.tabIndex = 0;
+      li.addEventListener("click", () => go(k));
+      li.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(k); } });
+    });
+    new IntersectionObserver(([e]) => { seen = e.isIntersecting; if (seen) go(cur); else clearTimeout(timer); }, { threshold: 0.35 }).observe(ol);
+    go(0);
+  }
+  // the problem statement fills in, word by word, as you scroll
+  const h = document.getElementById("zosto");
+  if (h && !calm) {
+    const words = h.textContent.trim().split(/\s+/);
+    h.textContent = "";
+    const spans = words.map((w, i) => {
+      const s = document.createElement("span");
+      s.className = "w"; s.textContent = w;
+      h.append(s); if (i < words.length - 1) h.append(" ");
+      return s;
+    });
+    h.classList.add("wfill");
+    let ticking = false;
+    const draw = () => {
+      ticking = false;
+      const r = h.getBoundingClientRect(), vh = innerHeight;
+      const p = Math.min(1, Math.max(0, (vh * 0.88 - r.top) / (vh * 0.45)));
+      const n = Math.round(p * spans.length);
+      spans.forEach((s, i) => s.classList.toggle("lit", i < n));
+    };
+    addEventListener("scroll", () => { if (!ticking) { ticking = true; requestAnimationFrame(draw); } }, { passive: true });
+    addEventListener("resize", draw);
+    draw();
+  }
+  // the light on the footer's wordmark follows the mouse; on touch screens it wanders by itself
+  const foot = document.querySelector(".site-foot"), text = document.querySelector(".fw-text");
+  if (foot && text && !calm) {
+    let tx = 28, ty = 42, x = 28, y = 42, frame = 0, visible = false;
+    const touch = matchMedia("(hover: none)").matches;
+    const step = (t) => {
+      frame = 0;
+      if (touch) { tx = 50 + 38 * Math.sin(t / 2600); ty = 45 + 30 * Math.cos(t / 3300); }
+      x += (tx - x) * 0.1; y += (ty - y) * 0.1;
+      text.style.setProperty("--mx", x.toFixed(2) + "%");
+      text.style.setProperty("--my", y.toFixed(2) + "%");
+      if (visible && (touch || Math.abs(tx - x) + Math.abs(ty - y) > 0.1)) frame = requestAnimationFrame(step);
+    };
+    foot.addEventListener("pointermove", (e) => {
+      const r = text.getBoundingClientRect();
+      tx = ((e.clientX - r.left) / r.width) * 100; ty = ((e.clientY - r.top) / r.height) * 100;
+      if (!frame) frame = requestAnimationFrame(step);
+    });
+    new IntersectionObserver(([e]) => { visible = e.isIntersecting; if (visible && !frame) frame = requestAnimationFrame(step); }).observe(foot);
   }
 }
 </script>
