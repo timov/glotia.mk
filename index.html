@@ -170,7 +170,7 @@ a{color:#0B6E8A}a:hover{color:#08546A}
 .hero>*{grid-area:1/1}
 .hero-inner{align-self:center}
 .hero-art{position:relative;justify-self:end;width:72%;aspect-ratio:1672/941}
-.hero-art img{-webkit-mask-image:linear-gradient(to right,transparent 0,#000 46%),linear-gradient(to bottom,transparent 0,#000 7%,#000 86%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0,#000 46%),linear-gradient(to bottom,transparent 0,#000 7%,#000 86%,transparent 100%);mask-composite:intersect}
+.hero-art .art{-webkit-mask-image:linear-gradient(to right,transparent 0,#000 46%),linear-gradient(to bottom,transparent 0,#000 7%,#000 86%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0,#000 46%),linear-gradient(to bottom,transparent 0,#000 7%,#000 86%,transparent 100%);mask-composite:intersect}
 .listen{position:absolute;left:31%;bottom:30%;width:224px;background:rgba(255,255,255,.74);-webkit-backdrop-filter:blur(8px) saturate(1.1);backdrop-filter:blur(8px) saturate(1.1);border:1px solid rgba(255,255,255,.9);border-radius:14px;box-shadow:0 12px 30px rgba(10,22,51,.12);padding:10px 13px 11px;animation:rise 1s cubic-bezier(.2,.8,.2,1) .5s both}
 /* the tail: the card comes out of the laptop's screen */
 .listen::after{content:"";position:absolute;left:30px;bottom:-11px;width:20px;height:11px;background:rgba(255,255,255,.74);clip-path:polygon(0 0,100% 0,50% 100%)}
@@ -189,11 +189,13 @@ a{color:#0B6E8A}a:hover{color:#08546A}
 .hero{display:block}
 .hero-inner{padding:56px 24px 8px}
 .hero-art{width:100%}
-.hero-art img{-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 10%,#000 86%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 0,#000 10%,#000 86%,transparent 100%)}
+.hero-art .art{-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 10%,#000 86%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 0,#000 10%,#000 86%,transparent 100%)}
 .listen{width:200px}
 }
 
 /* the evening picture: problem beside the facts */
+.paint{flex:1 1 100%;width:100%;aspect-ratio:1672/941;max-height:480px;margin:0}
+.paint img{width:100%;height:100%;display:block;object-fit:cover;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 12%,#000 88%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 10%,#000 86%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0,#000 12%,#000 88%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 10%,#000 86%,transparent 100%);mask-composite:intersect}
 .why{display:grid;align-items:center}
 .why>*{grid-area:1/1}
 .why-art{justify-self:end;width:70%;aspect-ratio:1672/941}
@@ -251,7 +253,7 @@ a{color:#0B6E8A}a:hover{color:#08546A}
 .hero .facts{display:grid!important;grid-template-columns:repeat(3,1fr);gap:10px!important;margin-top:6px!important;text-align:center;font-size:12.5px!important;line-height:1.3;text-shadow:0 0 14px rgba(246,244,239,.95)}
 .hero .facts span{flex-direction:column;gap:6px!important}
 .hero-art{align-self:end;justify-self:stretch;width:100%;height:360px;aspect-ratio:auto;margin-top:480px}
-.hero-art img{object-position:92% 50%;-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 34%,#000 94%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 0,#000 34%,#000 94%,transparent 100%)}
+.hero-art .art{object-position:92% 50%;-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 34%,#000 94%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 0,#000 34%,#000 94%,transparent 100%)}
 .listen{left:5%;bottom:9%;top:auto;width:184px;padding:8px 10px 9px;border-radius:12px}
 .listen>div:first-child{font-size:12px!important;gap:6px!important}
 .listen>div:first-child svg{width:18px;height:18px}
@@ -472,7 +474,8 @@ html{scroll-padding-top:84px}
   </div>
   </div>
   <div class="hero-art">
-    <img src="images/hero.webp" width="1672" height="941" fetchpriority="high" alt="Лекарка внимателно го слуша постар пациент, а покрај неа на бирото е отворен лаптоп." style="display: block; width: 100%; height: 100%; object-fit: cover">
+    <video class="art" src="images/hero-loop.mp4" poster="images/hero.webp" width="1672" height="941" autoplay muted loop playsinline preload="auto" role="img" aria-label="Лекарка внимателно го слуша постар пациент, а покрај неа на бирото е отворен лаптоп." style="display: block; width: 100%; height: 100%; object-fit: cover"></video>
+    <script>(function(){var v=document.currentScript.previousElementSibling;if(matchMedia("(prefers-reduced-motion: reduce)").matches){v.removeAttribute("autoplay");v.pause();}})();</script>
     <div class="listen" aria-hidden="true">
       <div style="display: flex; align-items: center; gap: 8px; font-size: 13.5px; font-weight: 600; color: #0A1633">
         <svg class="pt" width="22" height="22" viewBox="0 0 100 100" aria-hidden="true"><path class="pl" d="M50,92 C20,74 12,34 30,8 C46,32 54,64 50,92 Z" fill="#A8457E"></path><path class="pr" d="M50,92 C80,74 88,34 70,8 C54,32 46,64 50,92 Z" fill="#0B6E8A" fill-opacity="0.9"></path></svg>
@@ -848,7 +851,7 @@ html{scroll-padding-top:84px}
       <div class="rv" style="border-top: 1px solid #D9D4CA; padding-top: 16px"><span class="ico sm" aria-hidden="true"><svg viewBox="0 0 30 30" aria-hidden="true"><path class="s cloud" d="M9 23h13a4.5 4.5 0 0 0 .5-9 7 7 0 0 0-13.6 1.4A3.9 3.9 0 0 0 9 23z"/><path class="s o slash" d="M5.8 26.3L25.9 5.2"/></svg></span><dt style="font-weight: 600; font-size: 17px; color: #0A1633">Снимката не излегува</dt><dd style="margin: 6px 0 0; font-size: 15.5px; line-height: 1.55; color: #4A5468">Говорот се препознава на вашиот компјутер. Само извештајот, ако го вклучите, праќа текст без имиња и ЕМБГ.</dd></div>
       <div class="rv" style="border-top: 1px solid #D9D4CA; padding-top: 16px"><span class="ico sm" aria-hidden="true"><svg viewBox="0 0 30 30" aria-hidden="true"><circle class="s" cx="15" cy="15" r="11"/><path class="s" d="M15 15V9"/><path class="s o hand" d="M15 15l6 3"/></svg></span><dt style="font-weight: 600; font-size: 17px; color: #0A1633">Автоматско бришење</dt><dd style="margin: 6px 0 0; font-size: 15.5px; line-height: 1.55; color: #4A5468">Аудиото по 7 дена, диктатите по 30. Роковите се прилагодливи.</dd></div>
       <div class="rv" style="border-top: 1px solid #D9D4CA; padding-top: 16px"><span class="ico sm" aria-hidden="true"><svg viewBox="0 0 30 30" aria-hidden="true"><circle class="s" cx="15" cy="10.5" r="4.5"/><path class="s" d="M6.5 25a8.5 8.5 0 0 1 17 0"/><path class="s o slash" d="M5 26L25 5"/></svg></span><dt style="font-weight: 600; font-size: 17px; color: #0A1633">Без сметки</dt><dd style="margin: 6px 0 0; font-size: 15.5px; line-height: 1.55; color: #4A5468">Нема најава, нема лозинки, нема база на пациенти.</dd></div>
-      <div class="rv" style="border-top: 1px solid #D9D4CA; padding-top: 16px"><span class="ico sm" aria-hidden="true"><svg viewBox="0 0 30 30" aria-hidden="true"><path class="s" d="M4 9a2 2 0 0 1 2-2h6l2 3h10a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><circle class="o-fill dot" cx="11" cy="17" r="1.6"/><circle class="o-fill dot d2" cx="15" cy="17" r="1.6"/><circle class="o-fill dot d3" cx="19" cy="17" r="1.6"/></svg></span><dt style="font-weight: 600; font-size: 17px; color: #0A1633">Името не е во датотеките</dt><dd style="margin: 6px 0 0; font-size: 15.5px; line-height: 1.55; color: #4A5468">Полето за пациентот никогаш не станува име на папка или датотека.</dd></div>
+      <div class="rv" style="border-top: 1px solid #D9D4CA; padding-top: 16px"><span class="ico sm" aria-hidden="true"><svg viewBox="0 0 30 30" aria-hidden="true"><path class="s" d="M4 9a2 2 0 0 1 2-2h6l2 3h10a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><circle class="o-fill dot" cx="11" cy="17" r="1.6"/><circle class="o-fill dot d2" cx="15" cy="17" r="1.6"/><circle class="o-fill dot d3" cx="19" cy="17" r="1.6"/></svg></span><dt style="font-weight: 600; font-size: 17px; color: #0A1633">Името не е во датотеките</dt><dd style="margin: 6px 0 0; font-size: 15.5px; line-height: 1.55; color: #4A5468"><span class="gname">Glotia</span> не бара име на пациентот, па го нема ни во папките ни во датотеките.</dd></div>
     </dl>
   </div>
   <div class="rv" style="flex: 1 1 420px; min-width: 0; background: #FFFFFF; border: 1px solid #E6E1D8; border-radius: 24px; padding: 28px">
@@ -870,6 +873,7 @@ html{scroll-padding-top:84px}
       <text x="458" y="168" text-anchor="middle" font-size="14" fill="#5E6577" font-family="Segoe UI, system-ui, sans-serif">снимки: 0 бајти</text>
     </svg>
   </div>
+  <div class="rv paint"><img src="images/waiting.webp" width="1672" height="941" loading="lazy" alt="Пациенти мирно чекаат во светла чекална: бремена жена, постар маж со весник, млада жена и син со мајка си."></div>
   <div style="flex: 1 1 100%; min-width: 0; display: flex; flex-direction: column; gap: 20px">
     <h3 class="rv" id="standardi" style="margin: 0; font-size: 24px; font-weight: 650; letter-spacing: -0.01em; color: #0A1633; scroll-margin-top: 110px">Приватност и стандарди</h3>
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); gap: 24px 32px">
@@ -901,6 +905,7 @@ html{scroll-padding-top:84px}
         <span class="measure" aria-hidden="true" style="background: #E2F0F3"><span class="fillbar" style="background: #0B6E8A; width: 19%"></span></span>
       </div>
     </div>
+    <div class="rv paint"><img src="images/colleagues.webp" width="1672" height="941" loading="lazy" alt="Четири лекари во бели мантили разговараат и се смеат на кафе во просторијата за одмор."></div>
   </div>
 </section>
 
@@ -910,6 +915,7 @@ html{scroll-padding-top:84px}
     <h2 class="rv" id="naskoro-h" style="margin: 0; font-size: clamp(32px, 4vw, 50px); line-height: 1.08; font-weight: 650; letter-spacing: -0.025em; color: #0A1633">Во изработка</h2>
     <p style="margin: 0; font-size: 19px; line-height: 1.6; color: #4A5468">Ова го градиме сега. Базирано на информациите од лекарите и експертите во првата фаза на тестирање.</p>
   </div>
+  <div class="rv paint"><img src="images/team.webp" width="1672" height="941" loading="lazy" alt="Илустрација: луѓе што работат на компјутери во светла канцеларија, на ѕидот логото на Glotia."></div>
   <ul style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 20px">
       <li class="rv soon-card">
         <span class="soon-top"><span class="ico sm" aria-hidden="true"><svg viewBox="0 0 30 30" aria-hidden="true"><path class="s" d="M3 6.5A2.5 2.5 0 0 1 5.5 4h11A2.5 2.5 0 0 1 19 6.5v6a2.5 2.5 0 0 1-2.5 2.5H10l-4 3.5V15h-.5A2.5 2.5 0 0 1 3 12.5z"/><path class="s o" d="M22 10h2.5A2.5 2.5 0 0 1 27 12.5v6a2.5 2.5 0 0 1-2.5 2.5H24v3.5L20 21h-5.5A2.5 2.5 0 0 1 12 18.5V18"/></svg></span><span class="soon-pill">Наскоро</span></span>
