@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Glotia | Затоа што пациентот заслужува внимание.</title>
-<meta name="claude:search" content="A Macedonian-language website for Glotia, a medical dictation app that writes doctors' reports on their own computer. Visitors scroll through watercolour scenes of a doctor with a patient, an animated app window writing a dictation, feature cards with moving examples, a privacy section and a call to join a pilot. Navy and warm paper with petrol blue and orchid accents; a product landing page.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -158,7 +157,7 @@ a{color:#0B6E8A}a:hover{color:#08546A}
 
 .flow{stroke-dasharray:5 7;animation:flow 1.4s linear infinite}
 @keyframes flow{to{stroke-dashoffset:-24}}
-.gname{white-space:nowrap}
+.gname{white-space:nowrap}.vname{white-space:nowrap}.vname::before{content:"";display:inline-block;width:.74em;height:.85em;margin-right:.14em;vertical-align:-.06em;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='8 2 84 95'%3E%3Cpath d='M50,92 C20,74 12,34 30,8 C46,32 54,64 50,92 Z' fill='none' stroke='%23E39AC6' stroke-width='6'/%3E%3Cpath d='M50,92 C80,74 88,34 70,8 C54,32 46,64 50,92 Z' fill='none' stroke='%235FB3D9' stroke-width='6'/%3E%3C/svg%3E") center/contain no-repeat}
 .gname::before{content:"";display:inline-block;width:.74em;height:.85em;margin-right:.14em;vertical-align:-.06em;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='11 5 78 89'%3E%3Cpath d='M50,92 C20,74 12,34 30,8 C46,32 54,64 50,92 Z' fill='%23A8457E'/%3E%3Cpath d='M50,92 C80,74 88,34 70,8 C54,32 46,64 50,92 Z' fill='%230B6E8A' fill-opacity='.9'/%3E%3C/svg%3E") center/contain no-repeat}
 #verba .gname::before,.site-foot .gname::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='11 5 78 89'%3E%3Cpath d='M50,92 C20,74 12,34 30,8 C46,32 54,64 50,92 Z' fill='%23E39AC6'/%3E%3Cpath d='M50,92 C80,74 88,34 70,8 C54,32 46,64 50,92 Z' fill='%235FB3D9' fill-opacity='.9'/%3E%3C/svg%3E")}
 .ghost{position:absolute;z-index:-1;pointer-events:none}
@@ -382,7 +381,7 @@ html{scroll-padding-top:84px}
       <a href="#kako">Како работи</a>
       <a href="#moj-termin">Мој Термин</a>
       <a href="#popravki">Поправки</a>
-      <a href="#verba">Verba</a>
+      <a href="#verba"><span class="vname">Verba</span></a>
       <a href="#privatnost">Приватност</a>
       <a href="#naskoro">Наскоро</a>
       <a href="/prasanja">Прашања</a>
@@ -398,7 +397,7 @@ html{scroll-padding-top:84px}
     <h1 id="hero-h" style="margin: 0; font-size: clamp(36px, 3.4vw, 50px); line-height: 1.02; font-weight: 700; letter-spacing: -0.035em; color: #0A1633">
       <span style="display: block">Затоа што пациентот заслужува внимание.</span>
     </h1>
-    <p style="margin: 0; font-size: 26px; line-height: 1.3; font-weight: 600; color: #0B6E8A; letter-spacing: -0.01em; display: flex; align-items: center; gap: 6px;"> <span class="gname"> Glotia</span> пишува. <svg width="26" height="26" viewBox="0 0 100 100" aria-hidden="true" style="width: 26px; height: 26px; flex-shrink: 0; display: inline-block;" > <path d="M50,92 C20,74 12,34 30,8 C46,32 54,64 50,92 Z" fill="none" stroke="#E39AC6" stroke-width="6"/> <path d="M50,92 C80,74 88,34 70,8 C54,32 46,64 50,92 Z" fill="none" stroke="#5FB3D9" stroke-width="6"/> </svg> <span class="vname" style="color: #a8457e;">Verba</span> валидира. </p>
+    <p style="margin: 0; font-size: 26px; line-height: 1.3; font-weight: 600; color: #0B6E8A; letter-spacing: -0.01em"><span class="gname">Glotia</span> пишува. <span style="white-space: nowrap"><span class="vname" style="color: #a8457e">Verba</span> валидира.</span></p>
     <p class="hero-desc" style="margin: 0; font-size: 19px; line-height: 1.6; color: #4A5468; max-width: 520px">
       Нашата мисија е лекарите да поминуваат помалку време во пишување медицинска документација, а повеќе време со пациентите. Диктирајте го наодот на македонски, со автоматско препознавање на дијагнози, лекови и дозирања. Затоа што секој пациент заслужува внимание.
     </p>
@@ -514,7 +513,7 @@ html{scroll-padding-top:84px}
     <div style="display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 20px; font-size: 13.5px; color: #4A5468">
       <span><span class="hl-drug">лек</span> од регистарот</span>
       <span><span class="hl-dx">дијагноза</span> од МКБ-10</span>
-      <span><span class="hl-check">провери</span> од Verba</span>
+      <span><span class="hl-check">провери</span> од <span class="vname">Verba</span></span>
       <span><span style="color: #9AA3B5">сиво</span>: се обработува</span>
     </div>
   </div>
@@ -571,7 +570,7 @@ html{scroll-padding-top:84px}
       <span aria-hidden="true" style="display: block; height: 3px; background: #E6E1D8; border-radius: 2px; overflow: hidden"><span class="fill p3"></span></span>
       <span class="ico" aria-hidden="true"><svg viewBox="0 0 30 30" aria-hidden="true"><path class="s" d="M7 3h11l5 5v19H7zM18 3v5h5M10.5 13h9M10.5 17h6"/><path class="s o chk" d="M14.5 22l2.5 2.5 5-5.5"/></svg></span>
       <h3 style="margin: 0; font-size: 22px; font-weight: 600; color: #0A1633">Конечен текст</h3>
-      <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A5468"><span class="gname">Glotia</span> го слуша истото уште еднаш, го поправа текстот, а Verba го валидира.</p>
+      <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A5468"><span class="gname">Glotia</span> го слуша истото уште еднаш, го поправа текстот, а <span class="vname">Verba</span> го валидира.</p>
     </li>
     <li class="rv" style="display: flex; flex-direction: column; gap: 14px">
       <span aria-hidden="true" style="display: block; height: 3px; background: #E6E1D8; border-radius: 2px; overflow: hidden"><span class="fill p4"></span></span>
@@ -688,7 +687,7 @@ html{scroll-padding-top:84px}
 
       <article class="rv" style="background: #0A1633; color: #FFFFFF; border-radius: 20px; padding: 30px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px">
         <p style="margin: 0; font-size: 24px; line-height: 1.35; font-weight: 600; letter-spacing: -0.01em">Ништо не се менува без трага. Секоја поправка е подвлечена, и секоја може да се врати.</p>
-        <a class="g-btn g-light" href="#verba" style="align-self: flex-start">А бројките? Verba</a>
+        <a class="g-btn g-light" href="#verba" style="align-self: flex-start">А бројките? <span class="vname">Verba</span></a>
       </article>
 
     </div>
@@ -700,11 +699,10 @@ html{scroll-padding-top:84px}
   <div class="sec" style="position: relative; max-width: 1200px; margin: 0 auto; padding: 120px 32px; display: flex; flex-direction: column; gap: 56px">
     <div style="display: flex; flex-direction: column; gap: 18px; max-width: 780px">
       <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-size: 17px; font-weight: 600; color: #FFFFFF">
-        <svg width="22" height="22" viewBox="0 0 100 100" aria-hidden="true"><path d="M50,92 C20,74 12,34 30,8 C46,32 54,64 50,92 Z" fill="none" stroke="#E39AC6" stroke-width="6"></path><path d="M50,92 C80,74 88,34 70,8 C54,32 46,64 50,92 Z" fill="none" stroke="#5FB3D9" stroke-width="6"></path></svg>
-        Verba<span class="slogan" style="font-weight: 400; color: #B9C2D6"><span class="dot">· </span>Зборови на кои можете да им верувате.</span>
+        <span class="vname">Verba</span><span class="slogan" style="font-weight: 400; color: #B9C2D6"><span class="dot">· </span>Зборови на кои можете да им верувате.</span>
       </div>
       <h2 class="rv" id="verba-h" style="margin: 0; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.05; font-weight: 650; letter-spacing: -0.025em; color: #FFFFFF">Втор пар очи на секој извештај.</h2>
-      <p style="margin: 0; font-size: 19px; line-height: 1.6; color: #B9C2D6">Verba е слојот проверки во позадина на <span class="gname">Glotia</span>. Ги обележува дозите, вредностите и кодовите што не се во ред и кажува зошто. Никогаш не менува број: одлуката е секогаш ваша.</p>
+      <p style="margin: 0; font-size: 19px; line-height: 1.6; color: #B9C2D6"><span class="vname">Verba</span> е слојот проверки во позадина на <span class="gname">Glotia</span>. Ги обележува дозите, вредностите и кодовите што не се во ред и кажува зошто. Никогаш не менува број: одлуката е секогаш ваша.</p>
     </div>
 
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(330px, 100%), 1fr)); gap: 24px">
@@ -892,7 +890,7 @@ html{scroll-padding-top:84px}
       <a href="#kako">Како работи</a>
       <a href="#moj-termin">Мој Термин</a>
       <a href="#popravki">Поправки</a>
-      <a href="#verba">Verba</a>
+      <a href="#verba"><span class="vname">Verba</span></a>
       <a href="#privatnost">Приватност</a>
       <a href="#naskoro">Наскоро</a>
       <a href="/prasanja">Често поставувани прашања</a>
