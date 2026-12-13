@@ -166,12 +166,12 @@ a{color:#0B6E8A}a:hover{color:#08546A}
 @keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
 
 /* hero: the painting on the right, fading into the paper; the headline on its empty side */
-.hero{display:grid;position:relative;overflow:hidden}
+.hero{display:grid;grid-template-columns:minmax(0,1fr);position:relative;overflow:hidden}
 .hero>*{grid-area:1/1}
 .hero-inner{align-self:center}
-.hero-art{position:relative;justify-self:end;width:76%;aspect-ratio:1672/941}
-.hero-art img{-webkit-mask-image:linear-gradient(to right,transparent 0,#000 34%),linear-gradient(to bottom,transparent 0,#000 7%,#000 86%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0,#000 34%),linear-gradient(to bottom,transparent 0,#000 7%,#000 86%,transparent 100%);mask-composite:intersect}
-.listen{position:absolute;left:29%;bottom:36%;width:224px;background:rgba(255,255,255,.74);-webkit-backdrop-filter:blur(8px) saturate(1.1);backdrop-filter:blur(8px) saturate(1.1);border:1px solid rgba(255,255,255,.9);border-radius:14px;box-shadow:0 12px 30px rgba(10,22,51,.12);padding:10px 13px 11px;animation:rise 1s cubic-bezier(.2,.8,.2,1) .5s both}
+.hero-art{position:relative;justify-self:end;width:72%;aspect-ratio:1672/941}
+.hero-art img{-webkit-mask-image:linear-gradient(to right,transparent 0,#000 46%),linear-gradient(to bottom,transparent 0,#000 7%,#000 86%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0,#000 46%),linear-gradient(to bottom,transparent 0,#000 7%,#000 86%,transparent 100%);mask-composite:intersect}
+.listen{position:absolute;left:31%;bottom:30%;width:224px;background:rgba(255,255,255,.74);-webkit-backdrop-filter:blur(8px) saturate(1.1);backdrop-filter:blur(8px) saturate(1.1);border:1px solid rgba(255,255,255,.9);border-radius:14px;box-shadow:0 12px 30px rgba(10,22,51,.12);padding:10px 13px 11px;animation:rise 1s cubic-bezier(.2,.8,.2,1) .5s both}
 /* the tail: the card comes out of the laptop's screen */
 .listen::after{content:"";position:absolute;left:30px;bottom:-11px;width:20px;height:11px;background:rgba(255,255,255,.74);clip-path:polygon(0 0,100% 0,50% 100%)}
 @keyframes rise{0%{opacity:0;transform:translateY(18px) scale(.94)}100%{opacity:1;transform:none}}
@@ -235,7 +235,7 @@ a{color:#0B6E8A}a:hover{color:#08546A}
 .hero{display:grid}
 .hero-inner{align-self:start;padding:36px 24px 0!important}
 .hero-text{gap:20px!important}
-#hero-h{font-size:40px!important;line-height:1.02!important}
+#hero-h{font-size:clamp(38px,11.8vw,52px)!important;line-height:1!important;letter-spacing:-.04em!important}
 .hero-desc{display:none}
 .hero-cta{flex-direction:column;align-items:stretch!important;gap:14px!important}
 .hero-cta .g-btn{justify-content:center;min-height:56px}
@@ -410,9 +410,9 @@ html{scroll-padding-top:84px}
 
 <section id="top" class="hero" aria-labelledby="hero-h">
   <div class="hero-inner" style="max-width: 1280px; width: 100%; margin: 0 auto; padding: 80px 32px 104px; position: relative; z-index: 1">
-  <div class="hero-text" style="max-width: 588px; display: flex; flex-direction: column; gap: 26px">
+  <div class="hero-text" style="max-width: 760px; display: flex; flex-direction: column; gap: 26px">
     <a class="mt-pill" href="#moj-termin"><span class="mt-dot" aria-hidden="true"></span>Работи со Мој Термин<span aria-hidden="true">→</span></a>
-    <h1 id="hero-h" style="margin: 0; font-size: clamp(36px, 3.4vw, 50px); line-height: 1.02; font-weight: 700; letter-spacing: -0.035em; color: #0A1633">
+    <h1 id="hero-h" style="margin: 0; font-size: clamp(44px, 4.9vw, 74px); line-height: 0.98; font-weight: 700; letter-spacing: -0.045em; color: #0A1633; text-wrap: balance; text-shadow: 0 0 14px #F6F4EF, 0 0 36px rgba(246,244,239,.95)">
       <span style="display: block">Затоа што пациентот заслужува внимание.</span>
     </h1>
     <p style="margin: 0; font-size: 26px; line-height: 1.3; font-weight: 600; color: #0B6E8A; letter-spacing: -0.01em"><span class="gname">Glotia</span> пишува. <span style="white-space: nowrap"><span class="vname" style="color: #a8457e">Verba</span> проверува.</span></p>
