@@ -54,6 +54,14 @@
   },
   {
    "@type": "Question",
+   "name": "Дали извештајот е готов додека пациентот е уште кај мене?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Да. Текстот се пишува додека зборувате, па по последниот збор останува само крајот: на обичен лаптоп конечниот текст е готов за околу 19 секунди, а извештајот неколку секунди потоа. Секој дел го копирате во Мој Термин со еден клик, па и упатот го издавате пред пациентот да стане од столот."
+   }
+  },
+  {
+   "@type": "Question",
    "name": "На каков компјутер работи?",
    "acceptedAnswer": {
     "@type": "Answer",
@@ -253,13 +261,13 @@ a{color:#0B6E8A}a:hover{color:#08546A}
 .listen{width:200px}
 }
 
-/* the evening picture: problem beside the facts */
+/* the visit picture: the doctor types, the patient waits */
 .why{display:grid;align-items:center}
 .why>*{grid-area:1/1}
 .why-art{justify-self:end;width:70%;aspect-ratio:1672/941}
 .why-h{position:relative;z-index:1}
-.why-art img{width:100%;height:100%;display:block;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 40%),linear-gradient(to bottom,transparent 0,#000 7%,#000 86%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0,#000 40%),linear-gradient(to bottom,transparent 0,#000 7%,#000 86%,transparent 100%);mask-composite:intersect}
-/* the leaving-on-time picture behind the closing call */
+.why-art img{width:100%;height:100%;display:block;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 16%),linear-gradient(to bottom,transparent 0,#000 7%,#000 86%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0,#000 16%),linear-gradient(to bottom,transparent 0,#000 7%,#000 86%,transparent 100%);mask-composite:intersect}
+/* the referral picture behind the closing call */
 .cta{display:grid;position:relative;overflow:hidden}
 .cta>*{grid-area:1/1}
 .cta-art{justify-self:center;align-self:start;width:100%;max-width:1440px;aspect-ratio:1672/941}
@@ -477,6 +485,10 @@ html{scroll-padding-top:84px}
   <details>
     <summary><span>Каде одат снимките и текстот?</span></summary>
     <p class="a">Остануваат на компјутерот на кој диктирате. Снимките никогаш не се праќаат. Ако го вклучите извештајот, текстот, без имиња, ЕМБГ, телефони и датуми, оди до јазичниот модел во облак што го пишува. На наши сервери не се праќа ништо. Снимките автоматски се бришат 7 дена откако текстот е готов, а диктатите по 30 дена; роковите може да ги смените во Поставки. Името на пациентот никогаш не се користи во имињата на датотеките.</p>
+  </details>
+  <details>
+    <summary><span>Дали извештајот е готов додека пациентот е уште кај мене?</span></summary>
+    <p class="a">Да. Текстот се пишува додека зборувате, па по последниот збор останува само крајот: на обичен лаптоп конечниот текст е готов за околу 19 секунди, а извештајот неколку секунди потоа. Секој дел го копирате во Мој Термин со еден клик, па и упатот го издавате пред пациентот да стане од столот.</p>
   </details>
   <details>
     <summary><span>На каков компјутер работи?</span></summary>

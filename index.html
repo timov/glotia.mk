@@ -194,15 +194,15 @@ a{color:#0B6E8A}a:hover{color:#08546A}
 .listen{width:200px}
 }
 
-/* the evening picture: problem beside the facts */
+/* the visit picture: the doctor types, the patient waits */
 .paint{flex:1 1 100%;width:100%;aspect-ratio:1672/941;max-height:480px;margin:0}
 .paint img{width:100%;height:100%;display:block;object-fit:cover;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 12%,#000 88%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 10%,#000 86%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0,#000 12%,#000 88%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 10%,#000 86%,transparent 100%);mask-composite:intersect}
 .why{display:grid;align-items:center}
 .why>*{grid-area:1/1}
 .why-art{justify-self:end;width:70%;aspect-ratio:1672/941}
 .why-h{position:relative;z-index:1}
-.why-art img{width:100%;height:100%;display:block;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 40%),linear-gradient(to bottom,transparent 0,#000 7%,#000 86%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0,#000 40%),linear-gradient(to bottom,transparent 0,#000 7%,#000 86%,transparent 100%);mask-composite:intersect}
-/* the leaving-on-time picture behind the closing call */
+.why-art img{width:100%;height:100%;display:block;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 16%),linear-gradient(to bottom,transparent 0,#000 7%,#000 86%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0,#000 16%),linear-gradient(to bottom,transparent 0,#000 7%,#000 86%,transparent 100%);mask-composite:intersect}
+/* the referral picture behind the closing call */
 .cta{display:grid;position:relative;overflow:hidden}
 .cta>*{grid-area:1/1}
 .cta-art{justify-self:center;align-self:start;width:100%;max-width:1440px;aspect-ratio:1672/941}
@@ -596,19 +596,19 @@ html{scroll-padding-top:84px}
   <svg class="ghost breathe" aria-hidden="true" viewBox="0 0 100 100" style="left: -150px; top: -130px; width: 520px; height: 520px; opacity: 0.45"><path d="M50,92 C20,74 12,34 30,8 C46,32 54,64 50,92 Z" fill="none" stroke="#A8457E" stroke-width="0.35"></path><path d="M50,92 C80,74 88,34 70,8 C54,32 46,64 50,92 Z" fill="none" stroke="#0B6E8A" stroke-width="0.35"></path></svg>
   <div class="sec" style="max-width: 1200px; margin: 0 auto; padding: 68px 32px; display: flex; flex-direction: column; gap: 56px">
     <div class="why">
-      <div class="why-art"><img src="images/evening.webp" width="1672" height="941" loading="lazy" alt="Лекарка доцна навечер сама во ординацијата куца на компјутер, покрај куп папки."></div>
-      <h2 class="rv why-h" id="zosto" style="margin: 0; max-width: 440px; font-size: clamp(32px, 4vw, 50px); line-height: 1.08; font-weight: 650; letter-spacing: -0.025em; color: #0A1633">Лекарите трошат скапоцено време на пишување и администрација.</h2>
+      <div class="why-art"><img src="images/visit.webp" width="1672" height="941" loading="lazy" alt="Лекарката куца на компјутерот, свртена кон екранот, а постариот пациент седи до бирото и чека."></div>
+      <h2 class="rv why-h" id="zosto" style="margin: 0; max-width: 440px; font-size: clamp(32px, 4vw, 50px); line-height: 1.08; font-weight: 650; letter-spacing: -0.025em; color: #0A1633">Додека лекарот куца, пациентот чека.</h2>
     </div>
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 40px">
+      <div class="rv stat" style="border-top: 2px solid #0A1633; padding-top: 22px; display: flex; flex-direction: column; gap: 12px">
+        <div style="font-size: 60px; line-height: 1; font-weight: 600; letter-spacing: -0.03em; color: #0A1633">37 %</div>
+        <p style="margin: 0; font-size: 17px; line-height: 1.55; color: #16213A">од прегледот лекарот го поминува на компјутерот и во администрација, наместо со пациентот.</p>
+        <p class="g-src" style="margin: 0; font-size: 13.5px; color: #5E6577"><a href="https://pubmed.ncbi.nlm.nih.gov/27595430/">Sinsky и сор., Annals of Internal Medicine, 2016</a></p>
+      </div>
       <div class="rv stat" style="border-top: 2px solid #0A1633; padding-top: 22px; display: flex; flex-direction: column; gap: 12px">
         <div style="font-size: 60px; line-height: 1; font-weight: 600; letter-spacing: -0.03em; color: #0A1633">≈ 2 ч</div>
         <p style="margin: 0; font-size: 17px; line-height: 1.55; color: #16213A">документација и администрација за секој час поминат со пациенти.</p>
         <p class="g-src" style="margin: 0; font-size: 13.5px; color: #5E6577"><a href="https://pubmed.ncbi.nlm.nih.gov/27595430/">Sinsky и сор., Annals of Internal Medicine, 2016</a></p>
-      </div>
-      <div class="rv stat" style="border-top: 2px solid #0A1633; padding-top: 22px; display: flex; flex-direction: column; gap: 12px">
-        <div style="font-size: 60px; line-height: 1; font-weight: 600; letter-spacing: -0.03em; color: #0A1633">5,9 ч</div>
-        <p style="margin: 0; font-size: 17px; line-height: 1.55; color: #16213A">од работен ден од 11,4 часа еден лекар поминува во електронскиот систем.</p>
-        <p class="g-src" style="margin: 0; font-size: 13.5px; color: #5E6577"><a href="https://www.annfammed.org/content/15/5/419">Arndt и сор., Annals of Family Medicine, 2017</a></p>
       </div>
       <div class="rv stat" style="border-top: 2px solid #0A1633; padding-top: 22px; display: flex; flex-direction: column; gap: 12px">
         <div style="font-size: 60px; line-height: 1; font-weight: 600; letter-spacing: -0.03em; color: #0A1633">3 ×</div>
@@ -649,13 +649,13 @@ html{scroll-padding-top:84px}
       <span aria-hidden="true" style="display: block; height: 3px; background: #E6E1D8; border-radius: 2px; overflow: hidden"><span class="fill p4"></span></span>
       <span class="ico" aria-hidden="true"><svg viewBox="0 0 30 30" aria-hidden="true"><path class="s" d="M11 7V5.5A2.5 2.5 0 0 1 13.5 3h10A2.5 2.5 0 0 1 26 5.5v13a2.5 2.5 0 0 1-2.5 2.5H22"/><rect class="s" x="5" y="9" width="16" height="18" rx="2.5"/><path class="s o chk" d="M9 18l3 3 5-6"/></svg></span>
       <h3 style="margin: 0; font-size: 22px; font-weight: 600; color: #0A1633">Проверувате и копирате</h3>
-      <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A5468">Обележаното го гледате со еден клик, а текстот го копирате во системот што веќе го користите.</p>
+      <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A5468">Обележаното го гледате со еден клик, а секој дел го копирате во Мој Термин додека пациентот е уште кај вас, и за упат.</p>
     </li>
   </ol>
   <div class="rv" style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 22px; padding: 26px 32px; background: #FFFFFF; border: 1px solid #E6E1D8; border-radius: 18px">
     <span class="ico" aria-hidden="true"><svg viewBox="0 0 30 30" aria-hidden="true"><circle class="s" cx="15" cy="17" r="10"/><path class="s" d="M12 3h6M15 3v4M23 8l1.8-1.8"/><path class="s o hand h17" d="M15 17V11"/></svg></span>
     <span style="font-size: 40px; font-weight: 600; letter-spacing: -0.02em; color: #0A1633">≈ 19 с</span>
-    <span style="font-size: 16px; line-height: 1.5; color: #4A5468; max-width: 360px">од последниот збор до готов, валидиран текст.</span>
+    <span style="font-size: 16px; line-height: 1.5; color: #4A5468; max-width: 360px">од последниот збор до готов, валидиран текст: пред пациентот да стане од столот.</span>
     <p style="margin: 0; flex-basis: 100%; font-size: 13.5px; color: #5E6577">Мерено на стотици диктати.</p>
   </div>
 </section>
@@ -907,7 +907,7 @@ html{scroll-padding-top:84px}
     <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
       <span class="ico" aria-hidden="true"><svg viewBox="0 0 30 30" aria-hidden="true"><circle class="s" cx="15" cy="15" r="11"/><path class="s" d="M15 15V9"/><path class="s o hand" d="M15 15l6 3"/></svg></span>
       <h2 class="rv" id="pilot-rez" style="margin: 0; font-size: clamp(32px, 4vw, 50px); line-height: 1.08; font-weight: 650; letter-spacing: -0.025em; color: #0A1633">Колку време заштедува?</h2>
-      <p style="margin: 0; font-size: 19px; line-height: 1.6; color: #4A5468">Досегашните мерења од пилотот: колку трае еден извештај, со и без <span class="gname">Glotia</span>. Продолжуваме да мериме и резултатите ги објавуваме тука, такви какви што се.</p>
+      <p style="margin: 0; font-size: 19px; line-height: 1.6; color: #4A5468">Колку трае еден извештај, со и без <span class="gname">Glotia</span>: наша проценка, додека не стигнат мерењата од пилотот. Резултатите ќе ги објавиме тука, такви какви што се.</p>
     </div>
     <div style="flex: 1 1 420px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(190px, 100%), 1fr)); gap: 16px">
       <div class="rv pilot-card" style="background: #FFFFFF; border: 1px solid #E6E1D8; border-radius: 18px; padding: 24px 26px; min-height: 160px; display: flex; flex-direction: column; justify-content: space-between; gap: 18px; box-shadow: 0 10px 30px rgba(10,22,51,0.06)">
@@ -1011,7 +1011,7 @@ html{scroll-padding-top:84px}
 </section>
 
 <section id="pilot" aria-labelledby="pilot-h" class="cta">
-  <div class="cta-art"><img src="images/leaving.webp" width="1672" height="941" loading="lazy" alt="Лекарката си оди од ординацијата навреме: го затвора лаптопот, со торба на рамо, во попладневно сонце."></div>
+  <div class="cta-art"><img src="images/referral.webp" width="1672" height="941" loading="lazy" alt="Прегледот е готов: насмеаната лекарка му го подава упатот на пациентот пред да си оди."></div>
   <div class="cta-inner">
     <div class="cta-text">
       <h2 class="rv" id="pilot-h" style="margin: 0; font-size: clamp(34px, 4.2vw, 56px); line-height: 1.04; font-weight: 700; letter-spacing: -0.03em; color: #0A1633">Пробајте ја <span class="gname">Glotia</span> во вашата ординација.</h2>
